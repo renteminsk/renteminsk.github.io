@@ -376,6 +376,20 @@
       "demo": false
     },
     {
+      "id": "dress-d24",
+      "category": "dresses",
+      "title": "Красное атласное платье миди",
+      "short": "Красное атласное платье миди",
+      "description": "Красное атласное платье миди.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d24/01.jpg",
+        "images/dress-d24/02.jpg",
+        "images/dress-d24/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d23",
       "category": "dresses",
       "title": "Коричневое вязаное мини-платье с воланом",

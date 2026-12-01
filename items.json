@@ -360,6 +360,20 @@
       "demo": false
     },
     {
+      "id": "dress-d18",
+      "category": "dresses",
+      "title": "",
+      "short": "Бежевое вязаное макси с открытой спиной и рукавами-колокол",
+      "description": "Бежевое вязаное макси с открытой спиной, завязками, рукавами-колокол с оборками на манжетах и оборкой по низу.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d18/01.jpg",
+        "images/dress-d18/02.jpg",
+        "images/dress-d18/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d17",
       "category": "dresses",
       "title": "",

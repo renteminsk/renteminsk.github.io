@@ -936,6 +936,18 @@
       "demo": false
     },
     {
+      "id": "skirt-s3",
+      "category": "skirts",
+      "title": "Белая прозрачная кружевная юбка",
+      "short": "Белая прозрачная кружевная юбка",
+      "description": "Белая прозрачная кружевная юбка.",
+      "price": "по запросу",
+      "images": [
+        "images/skirt-s3/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "skirt-s2",
       "category": "skirts",
       "title": "Белая юбка с кружевом по низу",

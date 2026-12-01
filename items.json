@@ -376,6 +376,19 @@
       "demo": false
     },
     {
+      "id": "dress-d23",
+      "category": "dresses",
+      "title": "Коричневое вязаное мини-платье с воланом",
+      "short": "Коричневое вязаное мини-платье с воланом",
+      "description": "Коричневое вязаное мини-платье с воланом.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d23/01.jpg",
+        "images/dress-d23/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d22",
       "category": "dresses",
       "title": "Белое трикотажное платье макси с оборками",

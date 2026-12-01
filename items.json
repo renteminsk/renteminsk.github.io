@@ -360,6 +360,18 @@
       "demo": false
     },
     {
+      "id": "dress-d19",
+      "category": "dresses",
+      "title": "",
+      "short": "Белое миди с американской проймой, кружевными вставками и разрезами",
+      "description": "Белое миди с американской проймой, вертикальными кружевными вставками и боковыми разрезами.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d19/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d18",
       "category": "dresses",
       "title": "",

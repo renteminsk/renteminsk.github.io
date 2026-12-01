@@ -936,6 +936,18 @@
       "demo": false
     },
     {
+      "id": "skirt-s4",
+      "category": "skirts",
+      "title": "Белая мини-юбка баллон",
+      "short": "Белая мини-юбка баллон",
+      "description": "Белая мини-юбка баллон.",
+      "price": "по запросу",
+      "images": [
+        "images/skirt-s4/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "skirt-s3",
       "category": "skirts",
       "title": "Белая прозрачная кружевная юбка",

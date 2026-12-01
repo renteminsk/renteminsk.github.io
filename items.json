@@ -372,6 +372,18 @@
       "demo": false
     },
     {
+      "id": "dress-d21",
+      "category": "dresses",
+      "title": "Белое мини-платье на тонких бретелях",
+      "short": "Белое мини-платье на тонких бретелях",
+      "description": "Белое мини-платье на тонких бретелях.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d21/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d20",
       "category": "dresses",
       "title": "Белое платье с открытой спиной",

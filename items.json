@@ -17,6 +17,10 @@
       "label": "Топы"
     },
     {
+      "id": "capes",
+      "label": "Накидки"
+    },
+    {
       "id": "glasses",
       "label": "Очки"
     }
@@ -883,6 +887,19 @@
       "price": "по запросу",
       "images": [
         "images/top-t2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "cape-c1",
+      "category": "capes",
+      "title": "Чёрная накидка с кружевными рукавами",
+      "short": "Чёрная длинная накидка с кружевными рукавами-колокол",
+      "description": "Чёрная длинная накидка с кружевными рукавами-колокол.",
+      "price": "по запросу",
+      "images": [
+        "images/cape-c1/01.jpg",
+        "images/cape-c1/02.jpg"
       ],
       "demo": false
     },

@@ -119,6 +119,7 @@
     sets: "комплект",
     dresses: "платье",
     tops: "топ",
+    capes: "накидка",
     glasses: "очки",
     skirts: "юбка",
     shoes: "обувь",

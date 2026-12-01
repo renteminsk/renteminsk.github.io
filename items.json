@@ -936,6 +936,18 @@
       "demo": false
     },
     {
+      "id": "skirt-s2",
+      "category": "skirts",
+      "title": "Белая юбка с кружевом по низу",
+      "short": "Белая юбка с кружевом по низу",
+      "description": "Белая юбка с кружевом по низу.",
+      "price": "по запросу",
+      "images": [
+        "images/skirt-s2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "skirt-s1",
       "category": "skirts",
       "title": "Белая мини-юбка с оборками",

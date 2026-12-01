@@ -128,6 +128,7 @@
   function displayTitle(item) {
     const name = (item.title || "").trim();
     const kind = kindLabels[item.category] || "образ";
+    if (item.category !== "looks") return name || kind;
     if (!name) return kind;
     return `${kind} "${name}"`;
   }

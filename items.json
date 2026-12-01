@@ -17,6 +17,10 @@
       "label": "Топы"
     },
     {
+      "id": "skirts",
+      "label": "Юбки"
+    },
+    {
       "id": "capes",
       "label": "Накидки"
     },
@@ -891,6 +895,18 @@
       "price": "по запросу",
       "images": [
         "images/top-t2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "skirt-s1",
+      "category": "skirts",
+      "title": "Белая мини-юбка с оборками",
+      "short": "Белая мини-юбка с оборками",
+      "description": "Белая мини-юбка с оборками.",
+      "price": "по запросу",
+      "images": [
+        "images/skirt-s1/01.jpg"
       ],
       "demo": false
     },

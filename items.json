@@ -21,6 +21,10 @@
       "label": "Юбки"
     },
     {
+      "id": "pants",
+      "label": "Штаны"
+    },
+    {
       "id": "capes",
       "label": "Накидки"
     },
@@ -877,6 +881,18 @@
       "demo": false
     },
     {
+      "id": "top-t6",
+      "category": "tops",
+      "title": "Жёлтый топ в клетку на завязках",
+      "short": "Жёлтый топ в клетку на завязках",
+      "description": "Жёлтый топ в клетку на завязках.",
+      "price": "по запросу",
+      "images": [
+        "images/top-t6/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "top-t5",
       "category": "tops",
       "title": "Молочный вязаный топ на пуговицах",
@@ -992,6 +1008,18 @@
       "price": "по запросу",
       "images": [
         "images/skirt-s1/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "pants-p1",
+      "category": "pants",
+      "title": "Белые свободные штаны на кулиске",
+      "short": "Белые свободные штаны на кулиске",
+      "description": "Белые свободные штаны на кулиске.",
+      "price": "по запросу",
+      "images": [
+        "images/pants-p1/01.jpg"
       ],
       "demo": false
     },

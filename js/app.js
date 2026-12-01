@@ -123,6 +123,7 @@
     glasses: "очки",
     kerchiefs: "косынка",
     skirts: "юбка",
+    pants: "штаны",
     shoes: "обувь",
     accessories: "аксессуар",
   };

@@ -488,9 +488,9 @@
       ],
       "price": "по запросу",
       "images": [
+        "images/dress-d13/03.jpg",
         "images/dress-d13/01.jpg",
-        "images/dress-d13/02.jpg",
-        "images/dress-d13/03.jpg"
+        "images/dress-d13/02.jpg"
       ],
       "demo": false
     },

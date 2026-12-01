@@ -376,6 +376,20 @@
       "demo": false
     },
     {
+      "id": "dress-d22",
+      "category": "dresses",
+      "title": "Белое трикотажное платье макси с оборками",
+      "short": "Белое трикотажное платье макси с оборками",
+      "description": "Белое трикотажное платье макси с оборками на бретелях и по низу.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d22/01.jpg",
+        "images/dress-d22/02.jpg",
+        "images/dress-d22/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d21",
       "category": "dresses",
       "title": "Белое мини-платье на тонких бретелях",

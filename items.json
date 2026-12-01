@@ -23,6 +23,10 @@
     {
       "id": "glasses",
       "label": "Очки"
+    },
+    {
+      "id": "kerchiefs",
+      "label": "Косынки"
     }
   ],
   "sizes": [
@@ -972,6 +976,18 @@
       "price": "по запросу",
       "images": [
         "images/glasses-g6/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "kerchief-k1",
+      "category": "kerchiefs",
+      "title": "Белая вязаная косынка",
+      "short": "Белая вязаная косынка",
+      "description": "Белая вязаная косынка.",
+      "price": "по запросу",
+      "images": [
+        "images/kerchief-k1/01.jpg"
       ],
       "demo": false
     }

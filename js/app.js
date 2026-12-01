@@ -121,6 +121,7 @@
     tops: "топ",
     capes: "накидка",
     glasses: "очки",
+    kerchiefs: "косынка",
     skirts: "юбка",
     shoes: "обувь",
     accessories: "аксессуар",

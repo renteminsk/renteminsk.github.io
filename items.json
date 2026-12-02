@@ -404,7 +404,8 @@
       "description": "Чёрное длинное платье с открытыми плечами и сеткой на талии.",
       "price": "по запросу",
       "images": [
-        "images/dress-d37/01.jpg"
+        "images/dress-d37/01.jpg",
+        "images/dress-d37/02.jpg"
       ],
       "demo": false
     },

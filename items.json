@@ -1175,6 +1175,18 @@
       "demo": false
     },
     {
+      "id": "kerchief-k2",
+      "category": "kerchiefs",
+      "title": "Белая кружевная косынка",
+      "short": "Белая кружевная косынка",
+      "description": "Белая кружевная косынка.",
+      "price": "по запросу",
+      "images": [
+        "images/kerchief-k2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "kerchief-k1",
       "category": "kerchiefs",
       "title": "Белая вязаная косынка",

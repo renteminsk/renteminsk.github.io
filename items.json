@@ -703,7 +703,8 @@
       ],
       "price": "по запросу",
       "images": [
-        "images/dress-d3/01.jpg"
+        "images/dress-d3/01.jpg",
+        "images/dress-d3/02.jpg"
       ],
       "demo": false
     },

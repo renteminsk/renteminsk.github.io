@@ -380,6 +380,18 @@
       "demo": false
     },
     {
+      "id": "dress-d28",
+      "category": "dresses",
+      "title": "Красное асимметричное платье с кольцом",
+      "short": "Красное асимметричное платье с кольцом",
+      "description": "Красное асимметричное платье с кольцом.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d28/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d27",
       "category": "dresses",
       "title": "Белое прозрачное кружевное платье макси",

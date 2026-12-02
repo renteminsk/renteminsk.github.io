@@ -117,6 +117,14 @@ code {
 }
 
 .conditions .pill {
+  margin-top: 0;
+}
+
+.conditions-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
   margin-top: 1.15rem;
 }
 
@@ -154,20 +162,8 @@ code {
 .catalog {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 3.2rem 1.25rem 4.5rem;
+  padding: 0.4rem 1.25rem 4.5rem;
   text-align: center;
-}
-
-.catalog-note {
-  margin: 0 0 1.1rem;
-  font-size: 0.95rem;
-  font-weight: 400;
-  letter-spacing: 0.02em;
-  text-transform: lowercase;
-}
-
-.catalog > .pill {
-  margin-bottom: 2.6rem;
 }
 
 .catalog-title {

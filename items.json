@@ -1426,6 +1426,18 @@
       "demo": false
     },
     {
+      "id": "kerchief-k4",
+      "category": "kerchiefs",
+      "title": "Молочная вязаная ажурная косынка",
+      "short": "Молочная вязаная ажурная косынка",
+      "description": "Молочная вязаная ажурная косынка.",
+      "price": "по запросу",
+      "images": [
+        "images/kerchief-k4/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "kerchief-k3",
       "category": "kerchiefs",
       "title": "Белая кружевная косынка с цветочным узором",

@@ -334,19 +334,6 @@ code {
   transform: scale(1.03);
 }
 
-.badge-demo {
-  position: absolute;
-  top: 0.65rem;
-  left: 0.65rem;
-  z-index: 1;
-  padding: 0.2rem 0.45rem;
-  font-size: 0.62rem;
-  letter-spacing: 0.1em;
-  text-transform: lowercase;
-  background: rgba(255, 252, 248, 0.9);
-  color: var(--ink-soft);
-}
-
 .badge-couple {
   position: absolute;
   top: 0.65rem;
@@ -360,10 +347,6 @@ code {
   font-size: 0.68rem;
   font-weight: 500;
   letter-spacing: 0.04em;
-}
-
-.badge-demo ~ .badge-couple {
-  top: 2.05rem;
 }
 
 .item-title {
@@ -499,14 +482,6 @@ code {
   padding-top: 0.2rem;
 }
 
-.modal-demo {
-  margin: 0 0 0.55rem;
-  font-size: 0.72rem;
-  letter-spacing: 0.12em;
-  text-transform: lowercase;
-  color: var(--ink-soft);
-}
-
 .modal-couple {
   margin: 0 0 0.55rem;
   padding: 0.2rem 0.6rem;
@@ -577,14 +552,6 @@ code {
 .modal-actions .pill {
   width: auto;
   align-self: flex-start;
-}
-
-.modal-note {
-  margin: 0;
-  padding-top: 1rem;
-  border-top: 1px solid var(--line);
-  font-size: 0.78rem;
-  color: var(--ink-soft);
 }
 
 body.modal-open {

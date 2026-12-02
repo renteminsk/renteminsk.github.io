@@ -21,7 +21,6 @@
     modal: document.getElementById("item-modal"),
     modalMain: document.getElementById("modal-main"),
     modalThumbs: document.getElementById("modal-thumbs"),
-    modalDemo: document.getElementById("modal-demo"),
     modalCouple: document.getElementById("modal-couple"),
     modalTitle: document.getElementById("modal-title"),
     modalPrice: document.getElementById("modal-price"),
@@ -153,12 +152,6 @@
 
     const media = document.createElement("div");
     media.className = "item-media";
-    if (item.demo) {
-      const badge = document.createElement("span");
-      badge.className = "badge-demo";
-      badge.textContent = "демо";
-      media.appendChild(badge);
-    }
     if (item.couple) {
       const badge = document.createElement("span");
       badge.className = "badge-couple";
@@ -214,7 +207,6 @@
     state.currentItem = item;
     state.activeImage = 0;
 
-    els.modalDemo.hidden = !item.demo;
     els.modalCouple.hidden = !item.couple;
     els.modalTitle.textContent = displayTitle(item);
     els.modalPrice.textContent = displaySizes(item);

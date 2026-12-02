@@ -1426,6 +1426,18 @@
       "demo": false
     },
     {
+      "id": "kerchief-k3",
+      "category": "kerchiefs",
+      "title": "Белая кружевная косынка с цветочным узором",
+      "short": "Белая кружевная косынка с цветочным узором",
+      "description": "Белая кружевная косынка с цветочным узором.",
+      "price": "по запросу",
+      "images": [
+        "images/kerchief-k3/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "kerchief-k2",
       "category": "kerchiefs",
       "title": "Белая кружевная косынка",

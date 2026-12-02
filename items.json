@@ -393,6 +393,20 @@
       "demo": false
     },
     {
+      "id": "dress-d34",
+      "category": "dresses",
+      "title": "Чёрное длинное платье бандо с расклёшенными рукавами",
+      "short": "Чёрное длинное платье бандо с расклёшенными рукавами",
+      "description": "Чёрное длинное платье бандо с расклёшенными рукавами.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d34/01.jpg",
+        "images/dress-d34/02.jpg",
+        "images/dress-d34/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d31",
       "category": "dresses",
       "title": "Белый длинный сарафан с вышивкой по подолу",

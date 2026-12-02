@@ -1194,6 +1194,18 @@
       "demo": false
     },
     {
+      "id": "shorts-sh2",
+      "category": "shorts",
+      "title": "Белые кружевные шорты с воланами",
+      "short": "Белые кружевные шорты с воланами",
+      "description": "Белые кружевные шорты с воланами.",
+      "price": "по запросу",
+      "images": [
+        "images/shorts-sh2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "shorts-sh1",
       "category": "shorts",
       "title": "Чёрные кружевные шорты с воланами",

@@ -25,6 +25,10 @@
       "label": "Штаны"
     },
     {
+      "id": "shorts",
+      "label": "Шорты"
+    },
+    {
       "id": "capes",
       "label": "Накидки"
     },
@@ -1162,6 +1166,18 @@
       "price": "по запросу",
       "images": [
         "images/pants-p1/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "shorts-sh1",
+      "category": "shorts",
+      "title": "Чёрные кружевные шорты с воланами",
+      "short": "Чёрные кружевные шорты с воланами",
+      "description": "Чёрные кружевные шорты с воланами.",
+      "price": "по запросу",
+      "images": [
+        "images/shorts-sh1/01.jpg"
       ],
       "demo": false
     },

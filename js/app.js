@@ -124,6 +124,7 @@
     kerchiefs: "косынка",
     skirts: "юбка",
     pants: "штаны",
+    shorts: "шорты",
     shoes: "обувь",
     accessories: "аксессуар",
   };

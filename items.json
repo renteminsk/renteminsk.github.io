@@ -393,6 +393,18 @@
       "demo": false
     },
     {
+      "id": "dress-d30",
+      "category": "dresses",
+      "title": "Зелёный сарафан в мелкий горошек",
+      "short": "Зелёный сарафан в мелкий горошек",
+      "description": "Зелёный сарафан в мелкий горошек.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d30/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d29",
       "category": "dresses",
       "title": "Молочное кружевное корсетное платье с открытыми плечами",

@@ -47,6 +47,10 @@
     {
       "id": "accessories",
       "label": "Аксессуары"
+    },
+    {
+      "id": "shoes",
+      "label": "Обувь"
     }
   ],
   "sizes": [
@@ -1653,6 +1657,30 @@
       "price": "по запросу",
       "images": [
         "images/acc-a3/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "shoes-s1",
+      "category": "shoes",
+      "title": "Чёрные ботфорты на шнуровке и платформе",
+      "short": "Чёрные ботфорты на шнуровке и платформе",
+      "description": "Чёрные ботфорты на шнуровке и платформе.",
+      "price": "по запросу",
+      "images": [
+        "images/shoes-s1/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "shoes-s2",
+      "category": "shoes",
+      "title": "Красные замшевые босоножки на каблуке",
+      "short": "Красные замшевые босоножки на каблуке",
+      "description": "Красные замшевые босоножки на каблуке.",
+      "price": "по запросу",
+      "images": [
+        "images/shoes-s2/01.jpg"
       ],
       "demo": false
     }

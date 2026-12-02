@@ -959,6 +959,18 @@
       "demo": false
     },
     {
+      "id": "top-t8",
+      "category": "tops",
+      "title": "Чёрный ажурный жилет на завязке",
+      "short": "Чёрный ажурный жилет на завязке",
+      "description": "Чёрный ажурный жилет на завязке.",
+      "price": "по запросу",
+      "images": [
+        "images/top-t8/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "top-t7",
       "category": "tops",
       "title": "Чёрный топ с воланами на плечах",

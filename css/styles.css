@@ -79,35 +79,20 @@ code {
 .intro {
   background: var(--cream);
   text-align: center;
-  padding: 0.5rem 1.25rem 3.2rem;
+  padding: 0.35rem 1.25rem 0;
 }
 
 .intro-line {
-  margin: 0 0 1.4rem;
+  margin: 0;
   font-size: 1.15rem;
   letter-spacing: 0.04em;
   text-transform: lowercase;
 }
 
-.intro-flourish {
-  width: min(280px, 70vw);
-  display: block;
-  margin: 0 auto 1.8rem;
-  opacity: 0.85;
-}
-
-.intro-title {
-  font-family: var(--font);
-  font-weight: 500;
-  font-size: clamp(1.5rem, 3.5vw, 2rem);
-  text-transform: lowercase;
-  margin: 0 0 1.4rem;
-}
-
 .conditions {
   max-width: var(--max);
   margin: 0 auto;
-  padding: 0 1.25rem 3rem;
+  padding: 1.15rem 1.25rem 2.6rem;
   text-align: center;
 }
 

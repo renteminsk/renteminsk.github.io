@@ -1058,6 +1058,18 @@
       "demo": false
     },
     {
+      "id": "skirt-s5",
+      "category": "skirts",
+      "title": "Белая кружевная юбка на запах с воланами",
+      "short": "Белая кружевная юбка на запах с воланами",
+      "description": "Белая кружевная юбка на запах с воланами.",
+      "price": "по запросу",
+      "images": [
+        "images/skirt-s5/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "skirt-s4",
       "category": "skirts",
       "title": "Белая мини-юбка баллон",

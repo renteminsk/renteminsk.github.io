@@ -59,6 +59,19 @@
   },
   "items": [
     {
+      "id": "look-hiver",
+      "category": "looks",
+      "title": "Hiver",
+      "short": "Белый кружевной корсет с расклёшенными рукавами и кружевная юбка макси",
+      "description": "Готовый образ «Hiver»: белый кружевной корсет со спущенными плечами и расклёшенными рукавами и белая кружевная юбка макси.",
+      "price": "по запросу",
+      "images": [
+        "images/look-hiver/01.jpg",
+        "images/look-hiver/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-cabaret",
       "category": "looks",
       "title": "Cabaret",

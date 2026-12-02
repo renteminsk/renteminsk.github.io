@@ -1052,7 +1052,8 @@
       ],
       "price": "по запросу",
       "images": [
-        "images/top-t2/01.jpg"
+        "images/top-t2/01.jpg",
+        "images/top-t2/02.jpg"
       ],
       "demo": false
     },

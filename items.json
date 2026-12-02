@@ -33,6 +33,10 @@
       "label": "Накидки"
     },
     {
+      "id": "furs",
+      "label": "Шубы"
+    },
+    {
       "id": "glasses",
       "label": "Очки"
     },
@@ -1426,6 +1430,20 @@
       "images": [
         "images/cape-c1/01.jpg",
         "images/cape-c1/02.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "fur-f1",
+      "category": "furs",
+      "title": "Короткая коричневая шуба с капюшоном",
+      "short": "Короткая коричневая шуба с капюшоном",
+      "description": "Короткая коричневая шуба с капюшоном.",
+      "price": "по запросу",
+      "images": [
+        "images/fur-f1/01.jpg",
+        "images/fur-f1/02.jpg",
+        "images/fur-f1/03.jpg"
       ],
       "demo": false
     },

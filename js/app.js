@@ -119,6 +119,7 @@
     dresses: "платье",
     tops: "топ",
     capes: "накидка",
+    furs: "шуба",
     glasses: "очки",
     kerchiefs: "косынка",
     skirts: "юбка",

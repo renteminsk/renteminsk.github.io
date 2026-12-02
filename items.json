@@ -393,6 +393,42 @@
       "demo": false
     },
     {
+      "id": "dress-d31",
+      "category": "dresses",
+      "title": "Белый длинный сарафан с вышивкой по подолу",
+      "short": "Белый длинный сарафан с вышивкой по подолу",
+      "description": "Белый длинный сарафан с вышивкой по подолу.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d31/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-d32",
+      "category": "dresses",
+      "title": "Оливковый длинный сарафан на бретелях",
+      "short": "Оливковый длинный сарафан на бретелях",
+      "description": "Оливковый длинный сарафан на бретелях.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d32/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-d33",
+      "category": "dresses",
+      "title": "Белое длинное платье-сетка с разрезом",
+      "short": "Белое длинное платье-сетка с разрезом",
+      "description": "Белое длинное платье-сетка с разрезом.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d33/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d30",
       "category": "dresses",
       "title": "Зелёный сарафан в мелкий горошек",

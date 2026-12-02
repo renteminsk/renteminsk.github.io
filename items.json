@@ -1407,6 +1407,19 @@
       "demo": false
     },
     {
+      "id": "skirt-s8",
+      "category": "skirts",
+      "title": "Чёрная длинная ярусная юбка",
+      "short": "Чёрная длинная ярусная юбка",
+      "description": "Чёрная длинная ярусная юбка.",
+      "price": "по запросу",
+      "images": [
+        "images/skirt-s8/01.jpg",
+        "images/skirt-s8/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "skirt-s7",
       "category": "skirts",
       "title": "Чёрная длинная юбка с воланом и шнуровкой на разрезе",

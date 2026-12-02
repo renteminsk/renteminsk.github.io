@@ -1257,6 +1257,18 @@
       "demo": false
     },
     {
+      "id": "pants-p2",
+      "category": "pants",
+      "title": "Молочные фактурные широкие штаны",
+      "short": "Молочные фактурные широкие штаны",
+      "description": "Молочные фактурные широкие штаны.",
+      "price": "по запросу",
+      "images": [
+        "images/pants-p2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "pants-p1",
       "category": "pants",
       "title": "Белые свободные штаны на кулиске",

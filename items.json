@@ -43,6 +43,10 @@
     {
       "id": "kerchiefs",
       "label": "Косынки"
+    },
+    {
+      "id": "accessories",
+      "label": "Аксессуары"
     }
   ],
   "sizes": [
@@ -1575,6 +1579,42 @@
       "price": "по запросу",
       "images": [
         "images/kerchief-k1/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "acc-a1",
+      "category": "accessories",
+      "title": "Серебристая корона со стразами",
+      "short": "Серебристая корона со стразами",
+      "description": "Серебристая корона со стразами.",
+      "price": "по запросу",
+      "images": [
+        "images/acc-a1/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "acc-a2",
+      "category": "accessories",
+      "title": "Серебристая тиара с листьями и кристаллами",
+      "short": "Серебристая тиара с листьями и кристаллами",
+      "description": "Серебристая тиара с листьями и кристаллами.",
+      "price": "по запросу",
+      "images": [
+        "images/acc-a2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "acc-a3",
+      "category": "accessories",
+      "title": "Эльфийские ушки",
+      "short": "Эльфийские ушки",
+      "description": "Эльфийские ушки.",
+      "price": "по запросу",
+      "images": [
+        "images/acc-a3/01.jpg"
       ],
       "demo": false
     }

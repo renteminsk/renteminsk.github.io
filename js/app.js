@@ -131,6 +131,7 @@
     capes: "накидка",
     furs: "шуба",
     glasses: "очки",
+    gloves: "перчатки",
     kerchiefs: "косынка",
     skirts: "юбка",
     pants: "штаны",

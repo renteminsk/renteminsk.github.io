@@ -985,6 +985,23 @@
       "demo": false
     },
     {
+      "id": "dress-midnight",
+      "category": "dresses",
+      "title": "Чёрное короткое платье с драпировкой",
+      "short": "Чёрное короткое платье с открытыми плечами и драпировкой",
+      "description": "Чёрное короткое платье с открытыми плечами и драпировкой.",
+      "sizes": [
+        "S"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/dress-midnight-02.jpg",
+        "images/dress-midnight-01.jpg",
+        "images/dress-d40/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d42",
       "category": "dresses",
       "title": "Серо-чёрное длинное сетчатое платье с принтом тай-дай",
@@ -1006,18 +1023,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d41/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d40",
-      "category": "dresses",
-      "title": "Чёрное короткое платье с открытыми плечами и драпировкой",
-      "short": "Чёрное короткое платье с открытыми плечами и драпировкой",
-      "description": "Чёрное короткое платье с открытыми плечами и драпировкой.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d40/01.jpg"
       ],
       "demo": false
     },
@@ -1243,22 +1248,6 @@
         "images/dress-flora-01.jpg",
         "images/dress-flora-02.jpg",
         "images/dress-flora-03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-midnight",
-      "category": "dresses",
-      "title": "Midnight",
-      "short": "Чёрное платье с запахом, длинными рукавами и драпировкой",
-      "description": "Платье «Midnight»: чёрное мини с запахом, длинными рукавами и мягкой драпировкой по бедру.",
-      "sizes": [
-        "S"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-midnight-02.jpg",
-        "images/dress-midnight-01.jpg"
       ],
       "demo": false
     },

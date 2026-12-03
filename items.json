@@ -71,6 +71,26 @@
   },
   "items": [
     {
+      "id": "look-caprice",
+      "category": "looks",
+      "title": "Caprice",
+      "short": "Белый корсет со шнуровкой, кружевные шорты и перчатки",
+      "description": "Готовый образ «Caprice»: белый жаккардовый корсет со шнуровкой на спине, короткие кружевные шорты, кружевные чулки, короткие перчатки и жемчужное колье. Размеры XS–M.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "по запросу",
+      "images": [
+        "images/look-caprice-02.jpg",
+        "images/look-caprice-01.jpg",
+        "images/look-caprice-03.jpg",
+        "images/look-caprice-04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -352,26 +372,6 @@
         "images/look-snow-queen-02.jpg",
         "images/look-snow-queen-03.jpg",
         "images/look-snow-queen-04.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-caprice",
-      "category": "looks",
-      "title": "Caprice",
-      "short": "Белый корсет со шнуровкой, кружевные шорты и перчатки",
-      "description": "Готовый образ «Caprice»: белый жаккардовый корсет со шнуровкой на спине, короткие кружевные шорты, кружевные чулки, короткие перчатки и жемчужное колье. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-caprice-02.jpg",
-        "images/look-caprice-01.jpg",
-        "images/look-caprice-03.jpg",
-        "images/look-caprice-04.jpg"
       ],
       "demo": false
     },

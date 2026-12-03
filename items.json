@@ -1150,25 +1150,6 @@
       "demo": false
     },
     {
-      "id": "dress-d10",
-      "category": "dresses",
-      "title": "Зелёное атласное платье с ремнём",
-      "short": "Зелёное атласное платье-комбинация с чёрным ремнём",
-      "description": "Зелёное атласное платье-комбинация с чёрным ремнём.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d10/01.jpg",
-        "images/dress-d10/02.jpg",
-        "images/dress-d10/03.jpg"
-      ],
-      "demo": false
-    },
-    {
       "id": "dress-d8",
       "category": "dresses",
       "title": "Белое платье с воротником",

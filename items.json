@@ -71,6 +71,20 @@
   },
   "items": [
     {
+      "id": "look-sylph",
+      "category": "looks",
+      "title": "Sylph",
+      "short": "Белый жаккардовый корсет, короткая юбка с кружевом и тиара",
+      "description": "Готовый образ «Sylph»: белый жаккардовый корсет на бретелях, короткая белая юбка с кружевной оборкой, серебристая тиара с листьями и белый кружевной чокер.",
+      "price": "по запросу",
+      "images": [
+        "images/look-sylph/01.jpg",
+        "images/look-sylph/02.jpg",
+        "images/look-sylph/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-perlamutr",
       "category": "looks",
       "title": "Ophelia",

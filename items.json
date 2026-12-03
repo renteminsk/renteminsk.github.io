@@ -1542,6 +1542,24 @@
       "demo": false
     },
     {
+      "id": "set-s4",
+      "category": "sets",
+      "title": "Комплект: белый топ и шорты",
+      "short": "Белый топ и белые шорты",
+      "description": "Белый топ и белые шорты.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "по запросу",
+      "images": [
+        "images/set-s4/01.jpg?v=2",
+        "images/set-s4/02.jpg?v=2"
+      ],
+      "demo": false
+    },
+    {
       "id": "set-s5",
       "category": "sets",
       "title": "Комплект: чёрный топ и юбка",
@@ -1555,24 +1573,6 @@
       "price": "по запросу",
       "images": [
         "images/set-s5/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "set-s4",
-      "category": "sets",
-      "title": "Комплект: белый топ и шорты",
-      "short": "Белый топ и белые шорты",
-      "description": "Белый топ и белые шорты.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/set-s4/01.jpg",
-        "images/set-s4/02.jpg"
       ],
       "demo": false
     },

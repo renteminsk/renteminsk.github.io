@@ -385,6 +385,26 @@
       "demo": false
     },
     {
+      "id": "look-sable",
+      "category": "looks",
+      "title": "Sable",
+      "short": "Чёрная блуза, корсет, длинная юбка и перчатки",
+      "description": "Готовый образ «Sable»: чёрная блуза, корсет, длинная юбка и прозрачные перчатки.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "70 BYN",
+      "images": [
+        "images/look-sable/01.jpg",
+        "images/look-sable/02.jpg",
+        "images/look-sable/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -455,25 +475,6 @@
         "images/look-roadtrip/01.jpg",
         "images/look-roadtrip/02.jpg",
         "images/look-roadtrip/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-sable",
-      "category": "looks",
-      "title": "Sable",
-      "short": "Чёрная блуза, корсет, длинная юбка и перчатки",
-      "description": "Готовый образ «Sable»: чёрная блуза с прозрачными рукавами, корсет, длинная юбка и длинные перчатки. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-sable/01.jpg",
-        "images/look-sable/02.jpg",
-        "images/look-sable/03.jpg"
       ],
       "demo": false
     },

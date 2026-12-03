@@ -912,6 +912,23 @@
       "demo": false
     },
     {
+      "id": "dress-d8",
+      "category": "dresses",
+      "title": "Белое платье-рубашка",
+      "short": "Белое платье с воротником и длинными рукавами",
+      "description": "Белое платье с воротником и длинными рукавами.",
+      "sizes": [
+        "M",
+        "L"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d8/01.jpg",
+        "images/dress-d8/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1167,24 +1184,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d11/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d8",
-      "category": "dresses",
-      "title": "Белое платье с воротником",
-      "short": "Белое платье с воротником и длинными рукавами",
-      "description": "Белое платье с воротником и длинными рукавами.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d8/01.jpg",
-        "images/dress-d8/02.jpg"
       ],
       "demo": false
     },

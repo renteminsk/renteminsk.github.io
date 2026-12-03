@@ -27,6 +27,7 @@
     modalCat: document.getElementById("modal-cat"),
     modalSize: document.getElementById("modal-size"),
     modalDesc: document.getElementById("modal-desc"),
+    modalLookNote: document.getElementById("modal-look-note"),
     modalActions: document.getElementById("modal-actions"),
   };
 
@@ -228,6 +229,7 @@
     fillMeta(els.modalPrice, item);
     els.modalCat.textContent = categoryLabel(item.category).toLowerCase();
     els.modalDesc.textContent = item.description;
+    els.modalLookNote.hidden = item.category !== "looks";
     els.modalActions.hidden = item.category !== "looks";
 
     els.modalSize.innerHTML = "";

@@ -91,6 +91,24 @@
       "demo": false
     },
     {
+      "id": "look-perlamutr",
+      "category": "looks",
+      "title": "Ophelia",
+      "short": "Белый корсет с объёмными рукавами, кружевная юбка и жемчуг",
+      "description": "Готовый образ «Ophelia»: корсет, топ с рукавами, кружевная юбка, чулки.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "80 BYN",
+      "images": [
+        "images/look-perlamutr/01.jpg",
+        "images/look-perlamutr/02.jpg",
+        "images/look-perlamutr/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -144,20 +162,6 @@
         "images/look-sylph/01.jpg",
         "images/look-sylph/02.jpg",
         "images/look-sylph/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-perlamutr",
-      "category": "looks",
-      "title": "Ophelia",
-      "short": "Белый корсет с объёмными рукавами, кружевная юбка и жемчуг",
-      "description": "Готовый образ «Ophelia»: белый корсет с объёмными рукавами на спущенных плечах, длинная белая кружевная юбка, жемчужный чокер и серьги.",
-      "price": "по запросу",
-      "images": [
-        "images/look-perlamutr/01.jpg",
-        "images/look-perlamutr/02.jpg",
-        "images/look-perlamutr/03.jpg"
       ],
       "demo": false
     },

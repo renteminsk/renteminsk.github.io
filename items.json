@@ -760,6 +760,25 @@
       "demo": false
     },
     {
+      "id": "dress-d1",
+      "category": "dresses",
+      "title": "Длинное вязаное платье",
+      "short": "Кремовое вязаное макси с открытыми плечами",
+      "description": "Кремовое вязаное макси с открытыми плечами.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d1/01.jpg",
+        "images/dress-d1/02.jpg",
+        "images/dress-d1/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1130,25 +1149,6 @@
       "images": [
         "images/dress-d8/01.jpg",
         "images/dress-d8/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d1",
-      "category": "dresses",
-      "title": "Кремовое вязаное платье макси",
-      "short": "Кремовое вязаное макси с открытыми плечами",
-      "description": "Кремовое вязаное макси с открытыми плечами.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d1/01.jpg",
-        "images/dress-d1/02.jpg",
-        "images/dress-d1/03.jpg"
       ],
       "demo": false
     },

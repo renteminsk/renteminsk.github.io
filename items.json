@@ -1492,6 +1492,22 @@
       "demo": false
     },
     {
+      "id": "set-s3",
+      "category": "sets",
+      "title": "Комплект: кроп-топ и юбка",
+      "short": "Белый кроп-топ с оборками и ярусная мини-юбка",
+      "description": "Белый кроп-топ с оборками и ярусная мини-юбка.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/set-s3/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "set-s5",
       "category": "sets",
       "title": "Комплект: чёрный топ и юбка",
@@ -1540,23 +1556,6 @@
       "price": "по запросу",
       "images": [
         "images/set-s2/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "set-s3",
-      "category": "sets",
-      "title": "Комплект: кроп-топ и юбка",
-      "short": "Белый кроп-топ с оборками и ярусная мини-юбка",
-      "description": "Белый кроп-топ с оборками и ярусная мини-юбка.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/set-s3/01.jpg"
       ],
       "demo": false
     },

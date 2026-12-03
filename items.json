@@ -640,6 +640,26 @@
       "demo": false
     },
     {
+      "id": "dress-d9",
+      "category": "dresses",
+      "title": "Бежевое платье-рубашка с ремнём",
+      "short": "Бежевое платье-рубашка с коричневым ремнём",
+      "description": "Бежевое платье-рубашка с коричневым ремнём.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "по запросу",
+      "images": [
+        "images/dress-d9/02.jpg",
+        "images/dress-d9/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -1058,24 +1078,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d11/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d9",
-      "category": "dresses",
-      "title": "Бежевое платье-рубашка с ремнём",
-      "short": "Бежевое платье-рубашка с коричневым ремнём",
-      "description": "Бежевое платье-рубашка с коричневым ремнём.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d9/02.jpg",
-        "images/dress-d9/01.jpg"
       ],
       "demo": false
     },

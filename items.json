@@ -149,6 +149,26 @@
       "demo": false
     },
     {
+      "id": "look-black-opera",
+      "category": "looks",
+      "title": "Aria",
+      "short": "Чёрный корсет с кружевом и бантами, длинная юбка и перчатки",
+      "description": "Готовый образ «Aria»: чёрный корсет, длинная юбка, перчатки.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "70 BYN",
+      "images": [
+        "images/look-black-opera-01.jpg",
+        "images/look-black-opera-02.jpg",
+        "images/look-black-opera-03.jpg",
+        "images/look-black-opera-04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -462,26 +482,6 @@
         "images/look-luna-01.jpg",
         "images/look-luna-03.jpg",
         "images/look-luna-04.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-black-opera",
-      "category": "looks",
-      "title": "Aria",
-      "short": "Чёрный корсет с кружевом и бантами, длинная юбка и перчатки",
-      "description": "Готовый образ «Ария»: чёрный корсет с кружевной отделкой и бантами, длинная юбка-годе, длинные перчатки и чокер. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-black-opera-01.jpg",
-        "images/look-black-opera-02.jpg",
-        "images/look-black-opera-03.jpg",
-        "images/look-black-opera-04.jpg"
       ],
       "demo": false
     },

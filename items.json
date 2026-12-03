@@ -1866,11 +1866,26 @@
       "title": "Белая кружевная юбка-килт",
       "short": "Белая кружевная юбка на запах с воланами",
       "description": "Белая кружевная юбка на запах с воланами.",
-      "price": "по запросу",
+      "price": "15 BYN",
       "images": [
         "images/skirt-s5/01.jpg"
       ],
       "demo": false
+    },
+    {
+      "id": "skirt-s6",
+      "category": "skirts",
+      "title": "Белая ярусная юбка макси с кружевом",
+      "short": "Белая ярусная юбка макси с кружевом",
+      "description": "Белая ярусная юбка макси с кружевом по низу и кулиской.",
+      "price": "20 BYN",
+      "images": [
+        "images/skirt-s6/01.jpg"
+      ],
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
     },
     {
       "id": "skirt-s8",
@@ -1894,18 +1909,6 @@
       "price": "по запросу",
       "images": [
         "images/skirt-s7/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "skirt-s6",
-      "category": "skirts",
-      "title": "Белая ярусная юбка макси с кружевом",
-      "short": "Белая ярусная юбка макси с кружевом",
-      "description": "Белая ярусная юбка макси с кружевом по низу и кулиской.",
-      "price": "по запросу",
-      "images": [
-        "images/skirt-s6/01.jpg"
       ],
       "demo": false
     },

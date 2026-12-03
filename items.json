@@ -128,6 +128,27 @@
       "demo": false
     },
     {
+      "id": "look-snow-queen",
+      "category": "looks",
+      "title": "Snow Queen",
+      "short": "Белый жаккардовый корсет, пышные рукава и короткая юбка с кружевом",
+      "description": "Готовый образ «Snow Queen»: белое платье, корсет, корона, колготки.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "80 BYN",
+      "images": [
+        "images/look-snow-queen-01.jpg",
+        "images/look-snow-queen-02.jpg",
+        "images/look-snow-queen-03.jpg",
+        "images/look-snow-queen-04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -361,26 +382,6 @@
         "images/look-eclipse/01.jpg",
         "images/look-eclipse/02.jpg",
         "images/look-eclipse/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-snow-queen",
-      "category": "looks",
-      "title": "Snow Queen",
-      "short": "Белый жаккардовый корсет, пышные рукава и короткая юбка с кружевом",
-      "description": "Готовый образ «Snow Queen»: белый жаккардовый корсет со шнуровкой, пышные рукава и короткая расклешённая юбка с кружевной каймой. Размеры M–XL.",
-      "sizes": [
-        "M",
-        "L",
-        "XL"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-snow-queen-01.jpg",
-        "images/look-snow-queen-02.jpg",
-        "images/look-snow-queen-03.jpg",
-        "images/look-snow-queen-04.jpg"
       ],
       "demo": false
     },

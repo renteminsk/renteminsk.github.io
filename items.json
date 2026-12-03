@@ -896,6 +896,22 @@
       "demo": false
     },
     {
+      "id": "dress-d4",
+      "category": "dresses",
+      "title": "Кремовое вязаное платье на пуговицах",
+      "short": "Кремовое вязаное миди на пуговицах с расклешёнными манжетами",
+      "description": "Кремовое вязаное миди на пуговицах с расклешёнными манжетами.",
+      "sizes": [
+        "S"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d4/01.jpg",
+        "images/dress-d4/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1169,24 +1185,6 @@
       "images": [
         "images/dress-d8/01.jpg",
         "images/dress-d8/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d4",
-      "category": "dresses",
-      "title": "Кремовое вязаное платье на пуговицах",
-      "short": "Кремовое вязаное миди на пуговицах с расклешёнными манжетами",
-      "description": "Кремовое вязаное миди на пуговицах с расклешёнными манжетами.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d4/01.jpg",
-        "images/dress-d4/02.jpg"
       ],
       "demo": false
     },

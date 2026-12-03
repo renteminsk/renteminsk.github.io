@@ -1037,6 +1037,25 @@
       "demo": false
     },
     {
+      "id": "dress-d12",
+      "category": "dresses",
+      "title": "Чёрное платье с корсетом",
+      "short": "Чёрное мини с корсетом",
+      "description": "Чёрное мини с корсетом.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "по запросу",
+      "images": [
+        "images/dress-d12/01.jpg",
+        "images/dress-d12/02.jpg",
+        "images/dress-d12/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d42",
       "category": "dresses",
       "title": "Серо-чёрное длинное сетчатое платье с принтом тай-дай",
@@ -1168,23 +1187,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d19/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d12",
-      "category": "dresses",
-      "title": "Чёрное платье с корсетом",
-      "short": "Чёрное мини с корсетом",
-      "description": "Чёрное мини с корсетом.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d12/01.jpg"
       ],
       "demo": false
     },

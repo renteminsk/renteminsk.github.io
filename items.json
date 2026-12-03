@@ -624,6 +624,22 @@
       "demo": false
     },
     {
+      "id": "dress-d27",
+      "category": "dresses",
+      "title": "Прозрачное пляжное платье",
+      "short": "Белое прозрачное кружевное платье макси",
+      "description": "Белое прозрачное кружевное платье макси с оборками.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d27/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -860,18 +876,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d28/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d27",
-      "category": "dresses",
-      "title": "Белое прозрачное кружевное платье макси",
-      "short": "Белое прозрачное кружевное платье макси",
-      "description": "Белое прозрачное кружевное платье макси с оборками.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d27/01.jpg"
       ],
       "demo": false
     },

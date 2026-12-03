@@ -476,6 +476,20 @@
       "demo": false
     },
     {
+      "id": "dress-d44",
+      "category": "dresses",
+      "title": "Чёрное атласное платье на запах с широкими рукавами",
+      "short": "Чёрное атласное платье на запах с широкими рукавами",
+      "description": "Чёрное атласное платье на запах с широкими рукавами.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d44/01.jpg",
+        "images/dress-d44/02.jpg",
+        "images/dress-d44/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d43",
       "category": "dresses",
       "title": "Шоколадное облегающее платье миди без рукавов",

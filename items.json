@@ -1645,11 +1645,15 @@
       "title": "Белая ажурная вязаная майка",
       "short": "Белая ажурная вязаная майка",
       "description": "Белая ажурная вязаная майка.",
-      "price": "по запросу",
+      "price": "20 BYN",
       "images": [
         "images/top-t15/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "XS",
+        "S"
+      ]
     },
     {
       "id": "top-t14",
@@ -1657,11 +1661,14 @@
       "title": "Молочный кружевной топ на пуговицах",
       "short": "Молочный кружевной топ на пуговицах",
       "description": "Молочный кружевной топ на пуговицах.",
-      "price": "по запросу",
+      "price": "20 BYN",
       "images": [
         "images/top-t14/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "XXS"
+      ]
     },
     {
       "id": "top-t13",

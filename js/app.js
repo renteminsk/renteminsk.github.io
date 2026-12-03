@@ -145,6 +145,21 @@
     return `размер ${labels[0]}–${labels[labels.length - 1]}`;
   }
 
+  function listedPrice(item) {
+    const price = (item.price || "").trim();
+    if (!price || price === "по запросу") return "";
+    return price;
+  }
+
+  function fillMeta(el, item) {
+    el.replaceChildren();
+    const sizeText = displaySizes(item);
+    const priceText = listedPrice(item);
+    if (sizeText) el.append(document.createTextNode(sizeText));
+    if (sizeText && priceText) el.append(document.createElement("br"));
+    if (priceText) el.append(document.createTextNode(priceText));
+  }
+
   function renderCard(item) {
     const btn = document.createElement("button");
     btn.type = "button";
@@ -171,7 +186,7 @@
 
     const price = document.createElement("p");
     price.className = "item-price";
-    price.textContent = displaySizes(item);
+    fillMeta(price, item);
 
     btn.append(media, title, price);
     btn.addEventListener("click", () => openModal(item));
@@ -210,7 +225,7 @@
 
     els.modalCouple.hidden = !item.couple;
     els.modalTitle.textContent = displayTitle(item);
-    els.modalPrice.textContent = displaySizes(item);
+    fillMeta(els.modalPrice, item);
     els.modalCat.textContent = categoryLabel(item.category).toLowerCase();
     els.modalDesc.textContent = item.description;
     els.modalActions.hidden = item.category !== "looks";

@@ -589,6 +589,23 @@
       "demo": false
     },
     {
+      "id": "dress-d3",
+      "category": "dresses",
+      "title": "Белое мини с оборками",
+      "short": "Белое мини с оборками и рукавами-колокол",
+      "description": "Белое мини с оборками и рукавами-колокол.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d3/01.jpg",
+        "images/dress-d3/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -1093,24 +1110,6 @@
         "images/dress-d1/01.jpg",
         "images/dress-d1/02.jpg",
         "images/dress-d1/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d3",
-      "category": "dresses",
-      "title": "Белое мини с оборками",
-      "short": "Белое мини с оборками и рукавами-колокол",
-      "description": "Белое мини с оборками и рукавами-колокол.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d3/01.jpg",
-        "images/dress-d3/02.jpg"
       ],
       "demo": false
     },

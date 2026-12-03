@@ -463,6 +463,25 @@
       "demo": false
     },
     {
+      "id": "look-autumn-manor",
+      "category": "looks",
+      "title": "Olive",
+      "short": "Коричневый замшевый тренч, чёрная водолазка, оливковая юбка и бежевые ботинки",
+      "description": "Готовый образ «Olive»: коричневый замшевый тренч, чёрная водолазка, широкий чёрный ремень с двумя пряжками, оливковая макси-юбка.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "price": "70 BYN",
+      "images": [
+        "images/look-autumn-manor/01.jpg",
+        "images/look-autumn-manor/02.jpg",
+        "images/look-autumn-manor/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -500,20 +519,6 @@
       "images": [
         "images/look-hiver/01.jpg",
         "images/look-hiver/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-autumn-manor",
-      "category": "looks",
-      "title": "Olive",
-      "short": "Коричневый замшевый тренч, чёрная водолазка, оливковая юбка и бежевые ботинки",
-      "description": "Готовый образ «Olive»: коричневый замшевый тренч, чёрная водолазка, широкий чёрный ремень с двумя пряжками, оливковая ярусная макси-юбка и бежевые ботинки на шнуровке.",
-      "price": "по запросу",
-      "images": [
-        "images/look-autumn-manor/01.jpg",
-        "images/look-autumn-manor/02.jpg",
-        "images/look-autumn-manor/03.jpg"
       ],
       "demo": false
     },

@@ -4,7 +4,7 @@
   const state = {
     data: null,
     category: "all",
-    size: "all",
+    sizes: [],
     sort: "default",
     activeImage: 0,
     currentItem: null,
@@ -13,6 +13,10 @@
   const els = {
     cats: document.getElementById("filter-categories"),
     size: document.getElementById("filter-size"),
+    sizeBtn: document.getElementById("filter-size-btn"),
+    sizeMenu: document.getElementById("filter-size-menu"),
+    sizeLabel: document.getElementById("filter-size-label"),
+    sizeClear: document.getElementById("filter-size-clear"),
     sort: document.getElementById("sort-order"),
     grid: document.getElementById("item-grid"),
     count: document.getElementById("catalog-count"),
@@ -44,7 +48,8 @@
     let items = state.data.items.filter((item) => {
       const catOk = state.category === "all" || item.category === state.category;
       const sizeOk =
-        state.size === "all" || (item.sizes || []).includes(state.size);
+        state.sizes.length === 0 ||
+        (item.sizes || []).some((size) => state.sizes.includes(size));
       return catOk && sizeOk;
     });
 
@@ -94,36 +99,25 @@
     });
   }
 
-  function renderSizeOptions() {
-    const used = new Set();
-    state.data.items.forEach((item) => {
-      (item.sizes || []).forEach((s) => used.add(s));
-    });
-    const order = state.data.sizes || [];
-    const sizes = [
-      ...order.filter((s) => used.has(s)),
-      ...[...used].filter((s) => !order.includes(s)),
-    ];
+  const SIZE_ORDER = ["XS", "S", "M", "L", "XL"];
 
-    els.size.innerHTML = "";
-    const all = document.createElement("option");
-    all.value = "all";
-    all.textContent = "размер";
-    els.size.appendChild(all);
-
-    sizes.forEach((s) => {
-      const opt = document.createElement("option");
-      opt.value = s;
-      opt.textContent = sizeLabel(s);
-      els.size.appendChild(opt);
-    });
+  function setSizeMenuOpen(open) {
+    els.sizeMenu.hidden = !open;
+    els.sizeBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    els.sizeBtn.classList.toggle("is-open", open);
   }
 
   function syncFilters() {
     els.cats.querySelectorAll("button").forEach((btn) => {
       btn.classList.toggle("is-active", btn.dataset.value === state.category);
     });
-    els.size.value = state.size;
+    els.sizeMenu.querySelectorAll("input[type='checkbox']").forEach((input) => {
+      input.checked = state.sizes.includes(input.value);
+    });
+    const label = state.sizes.length ? state.sizes.join(", ") : "размер";
+    els.sizeLabel.textContent = label;
+    els.sizeBtn.setAttribute("aria-label", state.sizes.length ? `Размер: ${label}` : "Размер");
+    els.sizeClear.hidden = state.sizes.length === 0;
     els.sort.value = state.sort;
   }
 
@@ -287,9 +281,24 @@
   }
 
   function bindUi() {
-    els.size.addEventListener("change", () => {
-      state.size = els.size.value;
+    els.sizeMenu.querySelectorAll("input[type='checkbox']").forEach((input) => {
+      input.addEventListener("change", () => {
+        state.sizes = SIZE_ORDER.filter((size) => {
+          const box = els.sizeMenu.querySelector(`input[value="${size}"]`);
+          return box && box.checked;
+        });
+        render();
+      });
+    });
+    els.sizeClear.addEventListener("click", () => {
+      state.sizes = [];
       render();
+    });
+    els.sizeBtn.addEventListener("click", () => {
+      setSizeMenuOpen(els.sizeMenu.hidden);
+    });
+    document.addEventListener("click", (e) => {
+      if (!els.size.contains(e.target)) setSizeMenuOpen(false);
     });
     els.sort.addEventListener("change", () => {
       state.sort = els.sort.value;
@@ -297,15 +306,24 @@
     });
     els.emptyReset.addEventListener("click", () => {
       state.category = "all";
-      state.size = "all";
+      state.sizes = [];
       state.sort = "default";
+      setSizeMenuOpen(false);
       render();
     });
     els.modal.querySelectorAll("[data-close]").forEach((el) => {
       el.addEventListener("click", closeModal);
     });
     document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && !els.modal.hidden) closeModal();
+      if (e.key !== "Escape") return;
+      if (!els.modal.hidden) {
+        closeModal();
+        return;
+      }
+      if (!els.sizeMenu.hidden) {
+        setSizeMenuOpen(false);
+        els.sizeBtn.focus();
+      }
     });
   }
 
@@ -335,7 +353,6 @@
     }
 
     renderCategories();
-    renderSizeOptions();
     bindUi();
     render();
     applyShotMode();

@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=16" />
+  <link rel="stylesheet" href="css/styles.css?v=18" />
 </head>
 <body>
   <main>
@@ -36,12 +36,19 @@
 
       <div class="catalog-toolbar">
         <div class="toolbar-left">
-          <label class="select-wrap">
-            <span class="sr-only">Размер</span>
-            <select id="filter-size" aria-label="Размер">
-              <option value="all">размер ▾</option>
-            </select>
-          </label>
+          <div class="size-filter" id="filter-size">
+            <button type="button" class="size-filter-btn" id="filter-size-btn" aria-haspopup="true" aria-expanded="false" aria-controls="filter-size-menu" aria-label="Размер">
+              <span id="filter-size-label">размер</span>
+            </button>
+            <div class="size-filter-menu" id="filter-size-menu" role="group" aria-label="Размер" hidden>
+              <label class="size-filter-option"><input type="checkbox" value="XS" /><span>XS</span></label>
+              <label class="size-filter-option"><input type="checkbox" value="S" /><span>S</span></label>
+              <label class="size-filter-option"><input type="checkbox" value="M" /><span>M</span></label>
+              <label class="size-filter-option"><input type="checkbox" value="L" /><span>L</span></label>
+              <label class="size-filter-option"><input type="checkbox" value="XL" /><span>XL</span></label>
+              <button type="button" class="size-filter-clear" id="filter-size-clear" hidden>сбросить</button>
+            </div>
+          </div>
         </div>
         <div class="toolbar-right">
           <label class="select-wrap select-sort">
@@ -98,6 +105,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=24" defer></script>
+  <script src="js/app.js?v=25" defer></script>
 </body>
 </html>

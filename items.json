@@ -1190,6 +1190,52 @@
       "demo": false
     },
     {
+      "id": "dress-d28",
+      "category": "dresses",
+      "title": "Красное асимметричное платье с кольцом",
+      "short": "Красное асимметричное платье с кольцом",
+      "description": "Красное асимметричное платье с кольцом.",
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d28/01.jpg"
+      ],
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
+    },
+    {
+      "id": "dress-d21",
+      "category": "dresses",
+      "title": "Белое мини-платье на тонких бретелях",
+      "short": "Белое мини-платье на тонких бретелях",
+      "description": "Белое мини-платье на тонких бретелях.",
+      "price": "30 BYN",
+      "images": [
+        "images/dress-d21/01.jpg"
+      ],
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
+    },
+    {
+      "id": "dress-d48",
+      "category": "dresses",
+      "title": "Чёрное бархатное платье со стразами",
+      "short": "Чёрное бархатное платье миди на тонких бретелях с россыпью страз",
+      "description": "Облегающее чёрное бархатное платье миди на тонких бретелях с металлическими вставками и деликатным мерцанием мелких страз.",
+      "sizes": [
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d48/01.jpg",
+        "images/dress-d48/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d42",
       "category": "dresses",
       "title": "Серо-чёрное длинное сетчатое платье с принтом тай-дай",
@@ -1227,18 +1273,6 @@
       "demo": false
     },
     {
-      "id": "dress-d28",
-      "category": "dresses",
-      "title": "Красное асимметричное платье с кольцом",
-      "short": "Красное асимметричное платье с кольцом",
-      "description": "Красное асимметричное платье с кольцом.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d28/01.jpg"
-      ],
-      "demo": false
-    },
-    {
       "id": "dress-d26",
       "category": "dresses",
       "title": "Молочное платье миди с открытыми плечами",
@@ -1247,18 +1281,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d26/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d21",
-      "category": "dresses",
-      "title": "Белое мини-платье на тонких бретелях",
-      "short": "Белое мини-платье на тонких бретелях",
-      "description": "Белое мини-платье на тонких бретелях.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d21/01.jpg"
       ],
       "demo": false
     },

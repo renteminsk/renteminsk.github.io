@@ -606,6 +606,24 @@
       "demo": false
     },
     {
+      "id": "dress-sonnet",
+      "category": "dresses",
+      "title": "Винтажное белое платье",
+      "short": "Белое длинное платье с кружевным верхом и широкими рукавами",
+      "description": "Белое макси с кружевным лифом, рюшами и широкими рукавами.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "60 BYN",
+      "images": [
+        "images/dress-sonnet-02.jpg",
+        "images/dress-sonnet-01.jpg",
+        "images/dress-sonnet-03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -1183,24 +1201,6 @@
         "images/dress-flora-01.jpg",
         "images/dress-flora-02.jpg",
         "images/dress-flora-03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-sonnet",
-      "category": "dresses",
-      "title": "Sonnet",
-      "short": "Белое длинное платье с кружевным верхом и широкими рукавами",
-      "description": "Платье «Sonnet»: белое макси с кружевным лифом, рюшами и широкими рукавами.",
-      "sizes": [
-        "XS",
-        "S"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-sonnet-02.jpg",
-        "images/dress-sonnet-01.jpg",
-        "images/dress-sonnet-03.jpg"
       ],
       "demo": false
     },

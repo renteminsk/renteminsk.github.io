@@ -71,6 +71,20 @@
   },
   "items": [
     {
+      "id": "look-carmilla",
+      "category": "looks",
+      "title": "Carmilla",
+      "short": "Чёрный атласный корсет, кружевные колготки и ботфорты",
+      "description": "Готовый образ «Carmilla»: чёрный атласный корсет-боди без бретелей, чёрные кружевные колготки, чёрные ботфорты на шнуровке и платформе, перчатки и чокер.",
+      "price": "по запросу",
+      "images": [
+        "images/look-carmilla/01.jpg",
+        "images/look-carmilla/02.jpg",
+        "images/look-carmilla/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-peony",
       "category": "looks",
       "title": "Peony",

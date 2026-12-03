@@ -723,6 +723,20 @@
       "demo": false
     },
     {
+      "id": "dress-d16",
+      "category": "dresses",
+      "title": "Белое мини с кружевом и бантом",
+      "short": "Белое хлопковое мини с кружевом, бантом и корсетным лифом",
+      "description": "Белое хлопковое мини с кружевным низом, бантом и корсетным лифом.",
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d16/03.jpg",
+        "images/dress-d16/01.jpg",
+        "images/dress-d16/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1022,20 +1036,6 @@
       "images": [
         "images/dress-d17/01.jpg",
         "images/dress-d17/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d16",
-      "category": "dresses",
-      "title": "Белое мини с кружевом и бантом",
-      "short": "Белое хлопковое мини с кружевом, бантом и корсетным лифом",
-      "description": "Белое хлопковое мини с кружевным низом, бантом и корсетным лифом.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d16/01.jpg",
-        "images/dress-d16/02.jpg",
-        "images/dress-d16/03.jpg"
       ],
       "demo": false
     },

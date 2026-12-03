@@ -490,6 +490,13 @@ code {
   border-radius: 2px;
 }
 
+.modal-size.is-fixed select {
+  background-image: none;
+  padding-right: 0.75rem;
+  pointer-events: none;
+  cursor: default;
+}
+
 .modal-desc {
   margin: 0 0 1.4rem;
   font-size: 0.92rem;

@@ -1754,9 +1754,9 @@
       "description": "Чёрный топ с воланами на плечах.",
       "price": "20 BYN",
       "images": [
+        "images/top-t7/03.jpg",
         "images/top-t7/01.jpg",
         "images/top-t7/02.jpg",
-        "images/top-t7/03.jpg",
         "images/top-t7/04.jpg"
       ],
       "demo": false

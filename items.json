@@ -169,6 +169,26 @@
       "demo": false
     },
     {
+      "id": "look-luna",
+      "category": "looks",
+      "title": "Luna",
+      "short": "Белый кружевной корсет с широкими рукавами и длинная юбка",
+      "description": "Готовый образ «Luna»: белый кружевной корсет со шнуровкой, болеро с расклешёнными рукавами, кружевная юбка.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "80 BYN",
+      "images": [
+        "images/look-luna-02.jpg",
+        "images/look-luna-01.jpg",
+        "images/look-luna-03.jpg",
+        "images/look-luna-04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -462,26 +482,6 @@
         "images/look-nocturne-02.jpg",
         "images/look-nocturne-03.jpg",
         "images/look-nocturne-04.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-luna",
-      "category": "looks",
-      "title": "Luna",
-      "short": "Белый кружевной корсет с широкими рукавами и длинная юбка",
-      "description": "Готовый образ «Luna»: белый кружевной корсет со шнуровкой, болеро с расклешёнными рукавами и многоярусная кружевная юбка. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-luna-02.jpg",
-        "images/look-luna-01.jpg",
-        "images/look-luna-03.jpg",
-        "images/look-luna-04.jpg"
       ],
       "demo": false
     },

@@ -224,7 +224,7 @@
   }
 
   const LOUPE_SIZE = 200;
-  const LOUPE_ZOOM = 2.35;
+  const LOUPE_ZOOM = 1.5;
   const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
 
   function hideLoupe() {

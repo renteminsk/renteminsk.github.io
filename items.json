@@ -1475,6 +1475,23 @@
       "demo": false
     },
     {
+      "id": "set-s1",
+      "category": "sets",
+      "title": "Комплект: топ и длинная юбка",
+      "short": "Кремовый топ-халтер с оборками и длинная юбка с оборками",
+      "description": "Кремовый топ-халтер с оборками и длинная юбка с оборками.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "60 BYN",
+      "images": [
+        "images/set-s1/01.jpg",
+        "images/set-s1/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "set-s5",
       "category": "sets",
       "title": "Комплект: чёрный топ и юбка",
@@ -1506,24 +1523,6 @@
       "images": [
         "images/set-s4/01.jpg",
         "images/set-s4/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "set-s1",
-      "category": "sets",
-      "title": "Комплект: топ и длинная юбка",
-      "short": "Кремовый топ-халтер с оборками и длинная юбка с оборками",
-      "description": "Кремовый топ-халтер с оборками и длинная юбка с оборками.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/set-s1/01.jpg",
-        "images/set-s1/02.jpg"
       ],
       "demo": false
     },

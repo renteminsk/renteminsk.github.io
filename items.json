@@ -825,6 +825,25 @@
       "demo": false
     },
     {
+      "id": "dress-d35",
+      "category": "dresses",
+      "title": "Нежно-розовое платье с расклешенными рукавами",
+      "short": "Розовое шифоновое платье с открытыми плечами и расклёшенными рукавами",
+      "description": "Розовое шифоновое платье с открытыми плечами и расклёшенными рукавами.",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d35/01.jpg",
+        "images/dress-d35/02.jpg",
+        "images/dress-d35/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -910,20 +929,6 @@
       "images": [
         "images/dress-d39/01.jpg",
         "images/dress-d39/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d35",
-      "category": "dresses",
-      "title": "Розовое шифоновое платье с открытыми плечами и расклёшенными рукавами",
-      "short": "Розовое шифоновое платье с открытыми плечами и расклёшенными рукавами",
-      "description": "Розовое шифоновое платье с открытыми плечами и расклёшенными рукавами.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d35/01.jpg",
-        "images/dress-d35/02.jpg",
-        "images/dress-d35/03.jpg"
       ],
       "demo": false
     },

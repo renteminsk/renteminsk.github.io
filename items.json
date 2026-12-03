@@ -1155,6 +1155,24 @@
       "demo": false
     },
     {
+      "id": "dress-d6",
+      "category": "dresses",
+      "title": "Коричневое платье с капюшоном",
+      "short": "Коричневое облегающее макси с капюшоном",
+      "description": "Коричневое облегающее макси с капюшоном.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d6/01.jpg",
+        "images/dress-d6/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d42",
       "category": "dresses",
       "title": "Серо-чёрное длинное сетчатое платье с принтом тай-дай",
@@ -1266,24 +1284,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d11/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d6",
-      "category": "dresses",
-      "title": "Коричневое платье с капюшоном",
-      "short": "Коричневое облегающее макси с капюшоном",
-      "description": "Коричневое облегающее макси с капюшоном.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d6/01.jpg",
-        "images/dress-d6/02.jpg"
       ],
       "demo": false
     },

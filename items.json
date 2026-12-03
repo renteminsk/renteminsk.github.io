@@ -742,6 +742,24 @@
       "demo": false
     },
     {
+      "id": "dress-d13",
+      "category": "dresses",
+      "title": "Платье с открытой спиной",
+      "short": "Шампанское атласное мини со шнуровкой на спине",
+      "description": "Шампанское атласное мини со шнуровкой на спине.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "по запросу",
+      "images": [
+        "images/dress-d13/03.jpg",
+        "images/dress-d13/01.jpg",
+        "images/dress-d13/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1058,25 +1076,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d12/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d13",
-      "category": "dresses",
-      "title": "Шампанское платье со шнуровкой",
-      "short": "Шампанское атласное мини со шнуровкой на спине",
-      "description": "Шампанское атласное мини со шнуровкой на спине.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d13/03.jpg",
-        "images/dress-d13/01.jpg",
-        "images/dress-d13/02.jpg"
       ],
       "demo": false
     },

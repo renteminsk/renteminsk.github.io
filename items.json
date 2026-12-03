@@ -698,6 +698,19 @@
       "demo": false
     },
     {
+      "id": "dress-d38",
+      "category": "dresses",
+      "title": "Белое короткое платье с объёмными рукавами",
+      "short": "Белое короткое платье с V-вырезом и объёмными рукавами",
+      "description": "Белое короткое платье с объёмными рукавами.",
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d38/01.jpg",
+        "images/dress-d38/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -783,19 +796,6 @@
       "images": [
         "images/dress-d39/01.jpg",
         "images/dress-d39/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d38",
-      "category": "dresses",
-      "title": "Белое короткое платье с V-вырезом и объёмными рукавами",
-      "short": "Белое короткое платье с V-вырезом и объёмными рукавами",
-      "description": "Белое короткое платье с V-вырезом и объёмными рукавами.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d38/01.jpg",
-        "images/dress-d38/02.jpg"
       ],
       "demo": false
     },

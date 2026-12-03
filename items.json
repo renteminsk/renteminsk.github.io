@@ -519,24 +519,6 @@
       "demo": false
     },
     {
-      "id": "look-nyx",
-      "category": "looks",
-      "title": "Nyx",
-      "short": "Чёрное мини с корсетным лифом, сетчатые колготки и ботильоны",
-      "description": "Готовый образ «Nyx»: чёрное корсетное мини-платье, колготки в крупную сетку.",
-      "sizes": [
-        "XS",
-        "S"
-      ],
-      "price": "50 BYN",
-      "images": [
-        "images/look-nyx/01.jpg",
-        "images/look-nyx/02.jpg",
-        "images/look-nyx/03.jpg"
-      ],
-      "demo": false
-    },
-    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",

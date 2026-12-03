@@ -860,6 +860,24 @@
       "demo": false
     },
     {
+      "id": "dress-d17",
+      "category": "dresses",
+      "title": "Белое платье с пышными рукавами",
+      "short": "Белое хлопковое платье с пышными рукавами и корсетной шнуровкой",
+      "description": "Белое хлопковое платье с пышными длинными рукавами, корсетной шнуровкой на талии и кружевным низом.",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d17/01.jpg",
+        "images/dress-d17/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1094,19 +1112,6 @@
         "images/dress-d18/01.jpg?v=2",
         "images/dress-d18/02.jpg",
         "images/dress-d18/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d17",
-      "category": "dresses",
-      "title": "Белое платье с пышными рукавами",
-      "short": "Белое хлопковое платье с пышными рукавами и корсетной шнуровкой",
-      "description": "Белое хлопковое платье с пышными длинными рукавами, корсетной шнуровкой на талии и кружевным низом.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d17/01.jpg",
-        "images/dress-d17/02.jpg"
       ],
       "demo": false
     },

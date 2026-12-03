@@ -535,6 +535,23 @@
       "demo": false
     },
     {
+      "id": "dress-d22",
+      "category": "dresses",
+      "title": "Белое трикотажное платье макси",
+      "short": "Белое трикотажное платье макси с оборками",
+      "description": "Белое трикотажное платье макси с оборками на бретелях и по низу.",
+      "sizes": [
+        "S"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d22/01.jpg",
+        "images/dress-d22/02.jpg",
+        "images/dress-d22/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -834,20 +851,6 @@
       "images": [
         "images/dress-d23/01.jpg",
         "images/dress-d23/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d22",
-      "category": "dresses",
-      "title": "Белое трикотажное платье макси с оборками",
-      "short": "Белое трикотажное платье макси с оборками",
-      "description": "Белое трикотажное платье макси с оборками на бретелях и по низу.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d22/01.jpg",
-        "images/dress-d22/02.jpg",
-        "images/dress-d22/03.jpg"
       ],
       "demo": false
     },

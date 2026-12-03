@@ -25,7 +25,6 @@
     modalTitle: document.getElementById("modal-title"),
     modalPrice: document.getElementById("modal-price"),
     modalCat: document.getElementById("modal-cat"),
-    modalSize: document.getElementById("modal-size"),
     modalDesc: document.getElementById("modal-desc"),
     modalLookNote: document.getElementById("modal-look-note"),
     modalActions: document.getElementById("modal-actions"),
@@ -203,40 +202,15 @@
     syncFilters();
   }
 
-  function fillModalSizes(item) {
-    const sizes = item.sizes || [];
-    const wrap = els.modalSize.closest(".modal-size");
-    els.modalSize.innerHTML = "";
-
-    if (sizes.length > 1) {
-      sizes.forEach((s) => {
-        const opt = document.createElement("option");
-        opt.value = s;
-        opt.textContent = sizeLabel(s);
-        els.modalSize.appendChild(opt);
-      });
-      els.modalSize.disabled = false;
-      wrap.classList.remove("is-fixed");
-      return;
-    }
-
-    const opt = document.createElement("option");
-    opt.value = sizes[0] || "";
-    opt.textContent = sizes.length === 1 ? sizeLabel(sizes[0]) : "—";
-    els.modalSize.appendChild(opt);
-    els.modalSize.disabled = false;
-    wrap.classList.add("is-fixed");
-  }
-
   function syncBookingLinks(item) {
-    const size = els.modalSize.value;
+    const sizeText = displaySizes(item);
     const parts = [`Хочу забронировать «${item.title}»`];
-    if (size) parts.push(`размер ${size}`);
+    if (sizeText) parts.push(sizeText);
     const href = `https://instagram.com/renteminsk?text=${encodeURIComponent(parts.join(", "))}`;
     els.modalActions.querySelectorAll("a").forEach((link) => {
       link.href = href;
       const label = link.textContent.trim();
-      link.setAttribute("aria-label", size ? `${label}, размер ${size}` : label);
+      link.setAttribute("aria-label", sizeText ? `${label}, ${sizeText}` : label);
     });
   }
 
@@ -268,7 +242,6 @@
     els.modalDesc.textContent = item.description;
     els.modalLookNote.hidden = item.category !== "looks";
     els.modalActions.hidden = item.category !== "looks";
-    fillModalSizes(item);
     syncBookingLinks(item);
 
     els.modalThumbs.innerHTML = "";
@@ -316,9 +289,6 @@
     });
     els.modal.querySelectorAll("[data-close]").forEach((el) => {
       el.addEventListener("click", closeModal);
-    });
-    els.modalSize.addEventListener("change", () => {
-      if (state.currentItem) syncBookingLinks(state.currentItem);
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !els.modal.hidden) closeModal();

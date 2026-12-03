@@ -477,30 +477,6 @@ code {
   text-transform: lowercase;
 }
 
-.modal-size {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  gap: 0.35rem;
-  margin-bottom: 1.2rem;
-}
-
-.modal-size select {
-  border: 1px solid var(--line);
-  background-color: var(--cream);
-  background-position: right 0.7rem center;
-  padding: 0.55rem 1.8rem 0.55rem 0.75rem;
-  min-width: 8rem;
-  border-radius: 2px;
-}
-
-.modal-size.is-fixed select {
-  background-image: none;
-  padding-right: 0.75rem;
-  pointer-events: none;
-  cursor: default;
-}
-
 .modal-desc {
   margin: 0 0 1.4rem;
   font-size: 0.92rem;

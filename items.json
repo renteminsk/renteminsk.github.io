@@ -635,7 +635,8 @@
       ],
       "price": "50 BYN",
       "images": [
-        "images/dress-d27/01.jpg"
+        "images/dress-d27/01.jpg",
+        "images/dress-d27/02.jpg"
       ],
       "demo": false
     },
@@ -652,7 +653,7 @@
         "L",
         "XL"
       ],
-      "price": "по запросу",
+      "price": "50 BYN",
       "images": [
         "images/dress-d9/02.jpg",
         "images/dress-d9/01.jpg"

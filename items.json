@@ -71,6 +71,20 @@
   },
   "items": [
     {
+      "id": "look-perlamutr",
+      "category": "looks",
+      "title": "Перламутр",
+      "short": "Белый корсет с объёмными рукавами, кружевная юбка и жемчуг",
+      "description": "Готовый образ «Перламутр»: белый корсет с объёмными рукавами на спущенных плечах, длинная белая кружевная юбка, жемчужный чокер и серьги.",
+      "price": "по запросу",
+      "images": [
+        "images/look-perlamutr/01.jpg",
+        "images/look-perlamutr/02.jpg",
+        "images/look-perlamutr/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-hiver",
       "category": "looks",
       "title": "Hiver",

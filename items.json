@@ -1856,7 +1856,10 @@
         "images/top-t4/01.jpg",
         "images/top-t4/02.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
     },
     {
       "id": "top-t3",
@@ -1868,7 +1871,10 @@
       "images": [
         "images/top-t3/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
     },
     {
       "id": "top-t2",

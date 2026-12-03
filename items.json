@@ -71,6 +71,21 @@
   },
   "items": [
     {
+      "id": "look-peony",
+      "category": "looks",
+      "title": "Peony",
+      "short": "Розовое шифоновое мини, атласный корсет и тиара",
+      "description": "Готовый образ «Peony»: нежно-розовое шифоновое мини-платье со спущенными плечами и расклешёнными рукавами, розовый атласный корсет со шнуровкой и серебристая тиара.",
+      "price": "по запросу",
+      "images": [
+        "images/look-peony/01.jpg",
+        "images/look-peony/02.jpg",
+        "images/look-peony/03.jpg",
+        "images/look-peony/04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-nyx",
       "category": "looks",
       "title": "Nyx",

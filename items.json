@@ -1823,7 +1823,11 @@
       "images": [
         "images/top-t6/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "S",
+        "M"
+      ]
     },
     {
       "id": "top-t5",
@@ -1835,7 +1839,11 @@
       "images": [
         "images/top-t5/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "XS",
+        "S"
+      ]
     },
     {
       "id": "top-t4",

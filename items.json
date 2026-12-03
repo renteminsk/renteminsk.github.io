@@ -1508,6 +1508,21 @@
       "demo": false
     },
     {
+      "id": "set-s2",
+      "category": "sets",
+      "title": "Комплект: топ и шорты",
+      "short": "Белый топ на завязке и шорты с оборками",
+      "description": "Белый топ на завязке и шорты с оборками.",
+      "sizes": [
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/set-s2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "set-s5",
       "category": "sets",
       "title": "Комплект: чёрный топ и юбка",
@@ -1539,23 +1554,6 @@
       "images": [
         "images/set-s4/01.jpg",
         "images/set-s4/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "set-s2",
-      "category": "sets",
-      "title": "Комплект: топ и шорты",
-      "short": "Белый топ на завязке и шорты с оборками",
-      "description": "Белый топ на завязке и шорты с оборками.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/set-s2/01.jpg"
       ],
       "demo": false
     },

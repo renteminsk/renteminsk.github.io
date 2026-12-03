@@ -878,6 +878,24 @@
       "demo": false
     },
     {
+      "id": "dress-d43",
+      "category": "dresses",
+      "title": "Шоколадное облегающее платье миди с ремнём",
+      "short": "Шоколадное облегающее платье миди без рукавов",
+      "description": "Шоколадное облегающее платье миди с ремнём.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d43/01.jpg",
+        "images/dress-d43/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -900,19 +918,6 @@
         "images/dress-d44/01.jpg",
         "images/dress-d44/02.jpg",
         "images/dress-d44/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d43",
-      "category": "dresses",
-      "title": "Шоколадное облегающее платье миди без рукавов",
-      "short": "Шоколадное облегающее платье миди без рукавов",
-      "description": "Шоколадное облегающее платье миди без рукавов.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d43/01.jpg",
-        "images/dress-d43/02.jpg"
       ],
       "demo": false
     },

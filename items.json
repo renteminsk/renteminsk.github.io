@@ -1888,6 +1888,22 @@
       ]
     },
     {
+      "id": "skirt-s1",
+      "category": "skirts",
+      "title": "Белая мини-юбка с оборками",
+      "short": "Белая мини-юбка с оборками",
+      "description": "Белая мини-юбка с оборками.",
+      "price": "20 BYN",
+      "images": [
+        "images/skirt-s1/01.jpg"
+      ],
+      "demo": false,
+      "sizes": [
+        "XS",
+        "S"
+      ]
+    },
+    {
       "id": "skirt-s8",
       "category": "skirts",
       "title": "Чёрная длинная ярусная юбка",
@@ -1945,18 +1961,6 @@
       "price": "по запросу",
       "images": [
         "images/skirt-s2/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "skirt-s1",
-      "category": "skirts",
-      "title": "Белая мини-юбка с оборками",
-      "short": "Белая мини-юбка с оборками",
-      "description": "Белая мини-юбка с оборками.",
-      "price": "по запросу",
-      "images": [
-        "images/skirt-s1/01.jpg"
       ],
       "demo": false
     },

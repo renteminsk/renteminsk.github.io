@@ -325,6 +325,22 @@
       "demo": false
     },
     {
+      "id": "look-manor-love",
+      "category": "looks",
+      "title": "Manor Love",
+      "short": "Белая кружевная блуза, оливковая юбка и мужской коричневый плащ",
+      "description": "Парный образ — женский и мужской комплект. Готовый образ «Manor Love»: белый корсет, кружевное болеро, оливковая макси-юбка; мужской коричневый длинный плащ, вязаный свитер и коричневые брюки.",
+      "price": "160 BYN",
+      "couple": true,
+      "images": [
+        "images/look-manor-love/01.jpg",
+        "images/look-manor-love/02.jpg",
+        "images/look-manor-love/03.jpg",
+        "images/look-manor-love/04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -376,22 +392,6 @@
       "images": [
         "images/look-hiver/01.jpg",
         "images/look-hiver/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-manor-love",
-      "category": "looks",
-      "title": "Manor Love",
-      "short": "Белая кружевная блуза, оливковая юбка и мужской коричневый плащ",
-      "description": "Парный образ — женский и мужской комплект. Готовый образ «Manor Love»: белая кружевная блуза с рукавами-колокол, оливковая ярусная макси-юбка и чёрные ботинки; мужской коричневый длинный плащ, вязаный свитер и коричневые брюки.",
-      "price": "по запросу",
-      "couple": true,
-      "images": [
-        "images/look-manor-love/01.jpg",
-        "images/look-manor-love/02.jpg",
-        "images/look-manor-love/03.jpg",
-        "images/look-manor-love/04.jpg"
       ],
       "demo": false
     },

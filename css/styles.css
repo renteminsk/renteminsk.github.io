@@ -254,6 +254,7 @@ code {
 .grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  align-items: start;
   gap: var(--gap) 1.8rem;
   text-align: left;
 }
@@ -273,16 +274,19 @@ code {
 
 .item-media {
   position: relative;
-  aspect-ratio: 1 / 1.05;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--cream-deep);
   margin-bottom: 0.85rem;
 }
 
 .item-media img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 20%;
   transition: transform 0.45s ease;
 }
 

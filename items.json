@@ -71,6 +71,20 @@
   },
   "items": [
     {
+      "id": "look-nyx",
+      "category": "looks",
+      "title": "Nyx",
+      "short": "Чёрное мини с корсетным лифом, сетчатые колготки и ботильоны",
+      "description": "Готовый образ «Nyx»: чёрное мини-платье с корсетным лифом на тонких бретелях, колготки в крупную сетку и чёрные ботильоны на двойной платформе.",
+      "price": "по запросу",
+      "images": [
+        "images/look-nyx/01.jpg",
+        "images/look-nyx/02.jpg",
+        "images/look-nyx/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-sylph",
       "category": "looks",
       "title": "Sylph",

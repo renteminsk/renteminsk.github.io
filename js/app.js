@@ -93,9 +93,10 @@
 
     els.cats.addEventListener("click", (e) => {
       const btn = e.target.closest("button");
-      if (!btn) return;
+      if (!btn || btn.dataset.value === state.category) return;
       state.category = btn.dataset.value;
       render();
+      pushCatalogHistory();
     });
   }
 
@@ -197,7 +198,7 @@
     fillMeta(price, item);
 
     btn.append(media, title, price);
-    btn.addEventListener("click", () => openModal(item));
+    btn.addEventListener("click", () => openItem(item));
     return btn;
   }
 
@@ -248,6 +249,144 @@
     });
   }
 
+  function historyUrl({ item, category } = {}) {
+    const params = new URLSearchParams();
+    if (item) params.set("item", item);
+    if (category && category !== "all") params.set("cat", category);
+    const hash = params.toString();
+    const base = `${location.pathname}${location.search}`;
+    return hash ? `${base}#${hash}` : base;
+  }
+
+  function readLocation() {
+    const raw = location.hash.startsWith("#") ? location.hash.slice(1) : "";
+    const params = new URLSearchParams(raw);
+    const category = params.get("cat") || "all";
+    const known = (state.data.categories || []).some((cat) => cat.id === category);
+    return {
+      category: known ? category : "all",
+      item: params.get("item") || "",
+    };
+  }
+
+  function catalogHistoryState(scrollY = window.scrollY) {
+    return { view: "catalog", category: state.category, scrollY };
+  }
+
+  function itemHistoryState(id, scrollY) {
+    return { view: "item", id, category: state.category, scrollY };
+  }
+
+  function restoreScroll(scrollY) {
+    if (!Number.isFinite(scrollY)) return;
+    requestAnimationFrame(() => window.scrollTo(0, scrollY));
+  }
+
+  function showCatalogFromHistory(category, scrollY) {
+    if (!els.modal.hidden) closeModal();
+    if (category && category !== state.category) {
+      state.category = category;
+      render();
+    }
+    restoreScroll(scrollY);
+  }
+
+  function openItem(item) {
+    const scrollY = window.scrollY;
+    history.replaceState(
+      catalogHistoryState(scrollY),
+      "",
+      historyUrl({ category: state.category })
+    );
+    history.pushState(
+      itemHistoryState(item.id, scrollY),
+      "",
+      historyUrl({ item: item.id, category: state.category })
+    );
+    openModal(item);
+  }
+
+  function pushCatalogHistory() {
+    const scrollY = window.scrollY;
+    const previous = history.state;
+    if (previous) {
+      history.replaceState({ ...previous, scrollY }, "", location.href);
+    }
+    history.pushState(catalogHistoryState(scrollY), "", historyUrl({ category: state.category }));
+  }
+
+  function requestCloseModal() {
+    if (els.modal.hidden) return;
+    if (history.state && history.state.view === "item") {
+      history.back();
+      return;
+    }
+    history.replaceState(
+      catalogHistoryState(window.scrollY),
+      "",
+      historyUrl({ category: state.category })
+    );
+    closeModal();
+  }
+
+  function applyHistoryState(entry) {
+    const fallback = readLocation();
+    if (!entry || entry.view === "catalog") {
+      showCatalogFromHistory(
+        (entry && entry.category) || fallback.category,
+        entry && Number.isFinite(entry.scrollY) ? entry.scrollY : window.scrollY
+      );
+      return;
+    }
+    if (entry.view !== "item") return;
+    const item = state.data.items.find((candidate) => candidate.id === entry.id);
+    if (!item) {
+      showCatalogFromHistory(entry.category || "all", entry.scrollY || 0);
+      history.replaceState(
+        catalogHistoryState(entry.scrollY || 0),
+        "",
+        historyUrl({ category: entry.category || "all" })
+      );
+      return;
+    }
+    if (entry.category && entry.category !== state.category) {
+      state.category = entry.category;
+      render();
+    }
+    openModal(item);
+  }
+
+  function bootHistory() {
+    const loc = readLocation();
+    if (loc.category !== state.category) {
+      state.category = loc.category;
+      render();
+    }
+    const item = loc.item
+      ? state.data.items.find((candidate) => candidate.id === loc.item)
+      : null;
+    if (item) {
+      const scrollY = window.scrollY;
+      history.replaceState(
+        catalogHistoryState(scrollY),
+        "",
+        historyUrl({ category: state.category })
+      );
+      history.pushState(
+        itemHistoryState(item.id, scrollY),
+        "",
+        historyUrl({ item: item.id, category: state.category })
+      );
+      openModal(item);
+      return;
+    }
+    history.replaceState(
+      catalogHistoryState(window.scrollY),
+      "",
+      historyUrl({ category: state.category })
+    );
+  }
+
   function openModal(item) {
     state.currentItem = item;
     state.activeImage = 0;
@@ -283,10 +422,14 @@
   }
 
   function closeModal() {
+    const scrollY = history.state && Number.isFinite(history.state.scrollY)
+      ? history.state.scrollY
+      : null;
     els.modal.hidden = true;
     els.modal.setAttribute("aria-hidden", "true");
     document.body.classList.remove("modal-open");
     state.currentItem = null;
+    restoreScroll(scrollY);
   }
 
   function bindUi() {
@@ -314,25 +457,31 @@
       render();
     });
     els.emptyReset.addEventListener("click", () => {
+      const categoryChanged = state.category !== "all";
       state.category = "all";
       state.sizes = [];
       state.sort = "default";
       setSizeMenuOpen(false);
       render();
+      if (categoryChanged) pushCatalogHistory();
     });
     els.modal.querySelectorAll("[data-close]").forEach((el) => {
-      el.addEventListener("click", closeModal);
+      el.addEventListener("click", requestCloseModal);
     });
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape") return;
       if (!els.modal.hidden) {
-        closeModal();
+        requestCloseModal();
         return;
       }
       if (!els.sizeMenu.hidden) {
         setSizeMenuOpen(false);
         els.sizeBtn.focus();
       }
+    });
+    window.addEventListener("popstate", (event) => {
+      if (!state.data) return;
+      applyHistoryState(event.state);
     });
   }
 
@@ -364,6 +513,7 @@
     renderCategories();
     bindUi();
     render();
+    bootHistory();
     applyShotMode();
   }
 

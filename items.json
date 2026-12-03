@@ -247,6 +247,27 @@
       "demo": false
     },
     {
+      "id": "look-eclipse",
+      "category": "looks",
+      "title": "Eclipse",
+      "short": "Чёрная прозрачная макси-юбка, мраморные перчатки и ботинки на платформе",
+      "description": "Готовый образ «Eclipse»: чёрная прозрачная макси-юбка, перчатки и пояс с мраморным принтом.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "60 BYN",
+      "images": [
+        "images/look-eclipse/01.jpg",
+        "images/look-eclipse/02.jpg",
+        "images/look-eclipse/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -419,25 +440,6 @@
         "images/look-vesper/01.jpg",
         "images/look-vesper/02.jpg",
         "images/look-vesper/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-eclipse",
-      "category": "looks",
-      "title": "Eclipse",
-      "short": "Чёрная прозрачная макси-юбка, мраморные перчатки и ботинки на платформе",
-      "description": "Готовый образ «Eclipse»: чёрная прозрачная макси-юбка, прозрачный бюстгальтер, перчатки и пояс с мраморным принтом и ботинки на платформе. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-eclipse/01.jpg",
-        "images/look-eclipse/02.jpg",
-        "images/look-eclipse/03.jpg"
       ],
       "demo": false
     },

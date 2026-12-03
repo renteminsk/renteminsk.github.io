@@ -929,6 +929,25 @@
       "demo": false
     },
     {
+      "id": "dress-d24",
+      "category": "dresses",
+      "title": "Красное атласное платье с ремнём",
+      "short": "Красное атласное платье миди",
+      "description": "Красное атласное платье с ремнём.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d24/01.jpg",
+        "images/dress-d24/02.jpg",
+        "images/dress-d24/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1085,20 +1104,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d25/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d24",
-      "category": "dresses",
-      "title": "Красное атласное платье миди",
-      "short": "Красное атласное платье миди",
-      "description": "Красное атласное платье миди.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d24/01.jpg",
-        "images/dress-d24/02.jpg",
-        "images/dress-d24/03.jpg"
       ],
       "demo": false
     },

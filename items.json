@@ -194,6 +194,11 @@
       "title": "Cabaret",
       "short": "Чёрный атласный корсет, кружевная юбка и оперные перчатки",
       "description": "Готовый образ «Cabaret»: чёрный корсет, кружевные шортики, чёрные атласные перчатки, чулки.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
       "price": "70 BYN",
       "images": [
         "images/look-cabaret/02.jpg",
@@ -208,11 +213,36 @@
       "title": "Bohème",
       "short": "Чёрный вязаный жилет и белая ярусная макси-юбка",
       "description": "Готовый образ «Bohème»: чёрный вязаный жилет с шестигранным кружевом, белая юбка с оборками на кулиске.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
       "price": "60 BYN",
       "images": [
         "images/look-boheme/01.jpg",
         "images/look-boheme/02.jpg",
         "images/look-boheme/03.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "look-black-pearl",
+      "category": "looks",
+      "title": "Black Pearl",
+      "short": "Чёрный корсет без бретелей и белая ярусная макси-юбка",
+      "description": "Готовый образ «Black Pearl»: чёрный корсет, белая юбка, длинные перчатки.",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "по запросу",
+      "images": [
+        "images/look-black-pearl/01.jpg",
+        "images/look-black-pearl/02.jpg",
+        "images/look-black-pearl/03.jpg"
       ],
       "demo": false
     },
@@ -283,20 +313,6 @@
       "images": [
         "images/look-hiver/01.jpg",
         "images/look-hiver/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-black-pearl",
-      "category": "looks",
-      "title": "Black Pearl",
-      "short": "Чёрный корсет без бретелей и белая ярусная макси-юбка",
-      "description": "Готовый образ «Black Pearl»: чёрный корсет без бретелей и белая ярусная макси-юбка.",
-      "price": "по запросу",
-      "images": [
-        "images/look-black-pearl/01.jpg",
-        "images/look-black-pearl/02.jpg",
-        "images/look-black-pearl/03.jpg"
       ],
       "demo": false
     },

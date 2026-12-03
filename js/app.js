@@ -213,11 +213,18 @@
 
   function syncBookingLinks(item) {
     const sizeText = displaySizes(item);
-    const parts = [`Хочу забронировать «${item.title}»`];
-    if (sizeText) parts.push(sizeText);
-    const href = `https://instagram.com/renteminsk?text=${encodeURIComponent(parts.join(", "))}`;
+    const write = [`Интересует «${item.title}»`];
+    const fitting = [`Хочу записаться на примерку «${item.title}»`];
+    if (sizeText) {
+      write.push(sizeText);
+      fitting.push(sizeText);
+    }
+    const hrefs = {
+      instagram: `https://instagram.com/farguino_photo?text=${encodeURIComponent(write.join(", "))}`,
+      fitting: `https://instagram.com/renteminsk?text=${encodeURIComponent(fitting.join(", "))}`,
+    };
     els.modalActions.querySelectorAll("a").forEach((link) => {
-      link.href = href;
+      if (hrefs[link.dataset.action]) link.href = hrefs[link.dataset.action];
       const label = link.textContent.trim();
       link.setAttribute("aria-label", sizeText ? `${label}, ${sizeText}` : label);
     });
@@ -288,7 +295,7 @@
     els.modalCat.textContent = categoryLabel(item.category).toLowerCase();
     els.modalDesc.textContent = item.description;
     els.modalLookNote.hidden = item.category !== "looks";
-    els.modalActions.hidden = item.category !== "looks";
+    els.modalActions.hidden = false;
     syncBookingLinks(item);
 
     els.modalThumbs.innerHTML = "";

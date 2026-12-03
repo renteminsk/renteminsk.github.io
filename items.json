@@ -1435,9 +1435,9 @@
       ],
       "price": "300 BYN",
       "images": [
-        "images/wedding-w1/01.jpg",
-        "images/wedding-w1/02.jpg",
-        "images/wedding-w1/03.jpg"
+        "images/wedding-w1/01.jpg?v=2",
+        "images/wedding-w1/02.jpg?v=2",
+        "images/wedding-w1/03.jpg?v=2"
       ],
       "demo": false
     },

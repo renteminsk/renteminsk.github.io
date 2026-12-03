@@ -355,6 +355,26 @@
       "demo": false
     },
     {
+      "id": "look-nocturne",
+      "category": "looks",
+      "title": "Nocturne",
+      "short": "Чёрный кожаный корсет, кружевной верх и высокие сапоги",
+      "description": "Готовый образ «Nocturne»: чёрное готическое платье, корсет.",
+      "sizes": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "price": "70 BYN",
+      "images": [
+        "images/look-nocturne-01.jpg",
+        "images/look-nocturne-02.jpg",
+        "images/look-nocturne-03.jpg",
+        "images/look-nocturne-04.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -483,26 +503,6 @@
         "images/look-reverie-02.jpg",
         "images/look-reverie-03.jpg",
         "images/look-reverie-04.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-nocturne",
-      "category": "looks",
-      "title": "Nocturne",
-      "short": "Чёрный кожаный корсет, кружевной верх и высокие сапоги",
-      "description": "Готовый образ «Nocturne»: чёрный кожаный корсет с золотистыми крючками, кружевной верх, длинная юбка с разрезом и высокие сапоги на шнуровке. Размеры M–XL.",
-      "sizes": [
-        "M",
-        "L",
-        "XL"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-nocturne-01.jpg",
-        "images/look-nocturne-02.jpg",
-        "images/look-nocturne-03.jpg",
-        "images/look-nocturne-04.jpg"
       ],
       "demo": false
     },

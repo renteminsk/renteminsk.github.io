@@ -405,6 +405,25 @@
       "demo": false
     },
     {
+      "id": "look-vesper",
+      "category": "looks",
+      "title": "Vesper",
+      "short": "Белая блуза с рукавами-колокол и длинная юбка цвета шалфея",
+      "description": "Готовый образ «Vesper»: белая блуза с рукавами-колокол на завязках и длинная юбка с оборками цвета шалфея.",
+      "sizes": [
+        "XS",
+        "S",
+        "M"
+      ],
+      "price": "60 BYN",
+      "images": [
+        "images/look-vesper/01.jpg",
+        "images/look-vesper/02.jpg",
+        "images/look-vesper/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -475,25 +494,6 @@
         "images/look-roadtrip/01.jpg",
         "images/look-roadtrip/02.jpg",
         "images/look-roadtrip/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-vesper",
-      "category": "looks",
-      "title": "Vesper",
-      "short": "Белая блуза с рукавами-колокол и длинная юбка цвета шалфея",
-      "description": "Готовый образ «Vesper»: белая блуза с рукавами-колокол на завязках и длинная юбка с оборками цвета шалфея. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/look-vesper/01.jpg",
-        "images/look-vesper/02.jpg",
-        "images/look-vesper/03.jpg"
       ],
       "demo": false
     },

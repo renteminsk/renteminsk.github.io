@@ -844,6 +844,22 @@
       "demo": false
     },
     {
+      "id": "dress-d23",
+      "category": "dresses",
+      "title": "Коричневое вязаное мини-платье",
+      "short": "Коричневое вязаное мини-платье с воланом",
+      "description": "Коричневое вязаное мини-платье с воланом.",
+      "sizes": [
+        "S"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/dress-d23/01.jpg",
+        "images/dress-d23/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -1027,19 +1043,6 @@
         "images/dress-d24/01.jpg",
         "images/dress-d24/02.jpg",
         "images/dress-d24/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d23",
-      "category": "dresses",
-      "title": "Коричневое вязаное мини-платье с воланом",
-      "short": "Коричневое вязаное мини-платье с воланом",
-      "description": "Коричневое вязаное мини-платье с воланом.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d23/01.jpg",
-        "images/dress-d23/02.jpg"
       ],
       "demo": false
     },

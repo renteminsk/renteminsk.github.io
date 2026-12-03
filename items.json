@@ -809,6 +809,22 @@
       "demo": false
     },
     {
+      "id": "dress-d32",
+      "category": "dresses",
+      "title": "Оливковый сарафан на бретелях",
+      "short": "Оливковый длинный сарафан на бретелях",
+      "description": "Оливковый сарафан на бретелях.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/dress-d32/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -920,18 +936,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d31/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d32",
-      "category": "dresses",
-      "title": "Оливковый длинный сарафан на бретелях",
-      "short": "Оливковый длинный сарафан на бретелях",
-      "description": "Оливковый длинный сарафан на бретелях.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d32/01.jpg"
       ],
       "demo": false
     },

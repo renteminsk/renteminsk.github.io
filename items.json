@@ -571,6 +571,24 @@
       "demo": false
     },
     {
+      "id": "dress-d7",
+      "category": "dresses",
+      "title": "Жемчужное корсетное платье",
+      "short": "Светлое платье со шнуровкой",
+      "description": "Светлое платье со шнуровкой спереди и кружевом по вырезу.",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "price": "60 BYN",
+      "images": [
+        "images/dress-d7/01.jpg",
+        "images/dress-d7/02.jpg",
+        "images/dress-d7/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -1056,25 +1074,6 @@
       "images": [
         "images/dress-d8/01.jpg",
         "images/dress-d8/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d7",
-      "category": "dresses",
-      "title": "Белое платье со шнуровкой",
-      "short": "Светлое платье со шнуровкой",
-      "description": "Светлое платье со шнуровкой спереди и кружевом по вырезу.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d7/01.jpg",
-        "images/dress-d7/02.jpg",
-        "images/dress-d7/03.jpg"
       ],
       "demo": false
     },

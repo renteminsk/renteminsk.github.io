@@ -1904,6 +1904,36 @@
       ]
     },
     {
+      "id": "skirt-s2",
+      "category": "skirts",
+      "title": "Белая юбка с кружевом",
+      "short": "Белая юбка с кружевом по низу",
+      "description": "Белая юбка с кружевом по низу.",
+      "price": "20 BYN",
+      "images": [
+        "images/skirt-s2/01.jpg"
+      ],
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
+    },
+    {
+      "id": "skirt-s3",
+      "category": "skirts",
+      "title": "Белая прозрачная кружевная юбка",
+      "short": "Белая прозрачная кружевная юбка",
+      "description": "Белая прозрачная кружевная юбка.",
+      "price": "15 BYN",
+      "images": [
+        "images/skirt-s3/01.jpg"
+      ],
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
+    },
+    {
       "id": "skirt-s8",
       "category": "skirts",
       "title": "Чёрная длинная ярусная юбка",
@@ -1937,30 +1967,6 @@
       "price": "по запросу",
       "images": [
         "images/skirt-s4/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "skirt-s3",
-      "category": "skirts",
-      "title": "Белая прозрачная кружевная юбка",
-      "short": "Белая прозрачная кружевная юбка",
-      "description": "Белая прозрачная кружевная юбка.",
-      "price": "по запросу",
-      "images": [
-        "images/skirt-s3/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "skirt-s2",
-      "category": "skirts",
-      "title": "Белая юбка с кружевом по низу",
-      "short": "Белая юбка с кружевом по низу",
-      "description": "Белая юбка с кружевом по низу.",
-      "price": "по запросу",
-      "images": [
-        "images/skirt-s2/01.jpg"
       ],
       "demo": false
     },

@@ -803,8 +803,8 @@
       ],
       "price": "50 BYN",
       "images": [
-        "images/dress-d37/01.jpg",
-        "images/dress-d37/02.jpg"
+        "images/dress-d37/01.jpg?v=2",
+        "images/dress-d37/02.jpg?v=2"
       ],
       "demo": false
     },
@@ -837,9 +837,9 @@
       ],
       "price": "50 BYN",
       "images": [
-        "images/dress-d35/01.jpg",
-        "images/dress-d35/02.jpg",
-        "images/dress-d35/03.jpg"
+        "images/dress-d35/01.jpg?v=2",
+        "images/dress-d35/02.jpg?v=2",
+        "images/dress-d35/03.jpg?v=2"
       ],
       "demo": false
     },
@@ -890,8 +890,8 @@
       ],
       "price": "50 BYN",
       "images": [
-        "images/dress-d43/01.jpg",
-        "images/dress-d43/02.jpg"
+        "images/dress-d43/01.jpg?v=2",
+        "images/dress-d43/02.jpg?v=2"
       ],
       "demo": false
     },
@@ -923,8 +923,8 @@
       ],
       "price": "50 BYN",
       "images": [
-        "images/dress-d8/01.jpg",
-        "images/dress-d8/02.jpg"
+        "images/dress-d8/01.jpg?v=2",
+        "images/dress-d8/02.jpg?v=2"
       ],
       "demo": false
     },
@@ -1044,14 +1044,96 @@
       "description": "Чёрное мини с корсетом.",
       "sizes": [
         "XS",
+        "S"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/dress-d12/02.jpg",
+        "images/dress-d12/01.jpg",
+        "images/dress-d12/03.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-d39",
+      "category": "dresses",
+      "title": "Чёрное бархатное платье",
+      "short": "Чёрное бархатное платье",
+      "description": "Чёрное бархатное платье миди на запах с драпировкой.",
+      "sizes": [
         "S",
         "M"
       ],
-      "price": "по запросу",
+      "price": "50 BYN",
       "images": [
-        "images/dress-d12/01.jpg",
-        "images/dress-d12/02.jpg",
-        "images/dress-d12/03.jpg"
+        "images/dress-d39/02.jpg",
+        "images/dress-d39/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-d31",
+      "category": "dresses",
+      "title": "Белый сарафан с вышивкой",
+      "short": "Белый сарафан с вышивкой",
+      "description": "Белый длинный сарафан с вышивкой по подолу.",
+      "sizes": [
+        "XS",
+        "S"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/dress-d31/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-d5",
+      "category": "dresses",
+      "title": "Вязаное платье с бахромой",
+      "short": "Белое вязаное макси с бахромой по низу",
+      "description": "Белое вязаное макси с бахромой по низу.",
+      "sizes": [
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d5/01.jpg",
+        "images/dress-d5/02.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-flora",
+      "category": "dresses",
+      "title": "Белое корсетное платье",
+      "short": "Светлое короткое платье на завязках с пышной юбкой",
+      "description": "Платье «Flora»: светлое мини на бретелях-завязках, с корсетным лифом и пышной юбкой.",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-flora-01.jpg",
+        "images/dress-flora-02.jpg",
+        "images/dress-flora-03.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "dress-d19",
+      "category": "dresses",
+      "title": "Белое платье с кружевными вставками",
+      "short": "Белое миди с американской проймой, кружевными вставками и разрезами",
+      "description": "Белое миди с американской проймой, вертикальными кружевными вставками и боковыми разрезами.",
+      "sizes": [
+        "S",
+        "M"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/dress-d19/01.jpg"
       ],
       "demo": false
     },
@@ -1077,31 +1159,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d41/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d39",
-      "category": "dresses",
-      "title": "Чёрное бархатное платье миди на запах с драпировкой",
-      "short": "Чёрное бархатное платье миди на запах с драпировкой",
-      "description": "Чёрное бархатное платье миди на запах с драпировкой.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d39/01.jpg",
-        "images/dress-d39/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d31",
-      "category": "dresses",
-      "title": "Белый длинный сарафан с вышивкой по подолу",
-      "short": "Белый длинный сарафан с вышивкой по подолу",
-      "description": "Белый длинный сарафан с вышивкой по подолу.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d31/01.jpg"
       ],
       "demo": false
     },
@@ -1179,18 +1236,6 @@
       "demo": false
     },
     {
-      "id": "dress-d19",
-      "category": "dresses",
-      "title": "Белое платье с кружевными вставками",
-      "short": "Белое миди с американской проймой, кружевными вставками и разрезами",
-      "description": "Белое миди с американской проймой, вертикальными кружевными вставками и боковыми разрезами.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d19/01.jpg"
-      ],
-      "demo": false
-    },
-    {
       "id": "dress-d11",
       "category": "dresses",
       "title": "Сиреневое платье с открытыми плечами",
@@ -1204,24 +1249,6 @@
       "price": "по запросу",
       "images": [
         "images/dress-d11/01.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d5",
-      "category": "dresses",
-      "title": "Белое вязаное платье с бахромой",
-      "short": "Белое вязаное макси с бахромой по низу",
-      "description": "Белое вязаное макси с бахромой по низу.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d5/01.jpg",
-        "images/dress-d5/02.jpg"
       ],
       "demo": false
     },
@@ -1240,25 +1267,6 @@
       "images": [
         "images/dress-d6/01.jpg",
         "images/dress-d6/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-flora",
-      "category": "dresses",
-      "title": "Flora",
-      "short": "Светлое короткое платье на завязках с пышной юбкой",
-      "description": "Платье «Flora»: светлое мини на бретелях-завязках, с корсетным лифом и пышной юбкой.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-flora-01.jpg",
-        "images/dress-flora-02.jpg",
-        "images/dress-flora-03.jpg"
       ],
       "demo": false
     },
@@ -1863,7 +1871,7 @@
       "title": "Молочная вязаная ажурная косынка",
       "short": "Молочная вязаная ажурная косынка",
       "description": "Молочная вязаная ажурная косынка.",
-      "price": "по запросу",
+      "price": "5 BYN к образу",
       "images": [
         "images/kerchief-k4/01.jpg"
       ],
@@ -1875,7 +1883,7 @@
       "title": "Белая кружевная косынка с цветочным узором",
       "short": "Белая кружевная косынка с цветочным узором",
       "description": "Белая кружевная косынка с цветочным узором.",
-      "price": "по запросу",
+      "price": "5 BYN к образу",
       "images": [
         "images/kerchief-k3/01.jpg"
       ],
@@ -1887,7 +1895,7 @@
       "title": "Белая кружевная косынка",
       "short": "Белая кружевная косынка",
       "description": "Белая кружевная косынка.",
-      "price": "по запросу",
+      "price": "5 BYN к образу",
       "images": [
         "images/kerchief-k2/01.jpg"
       ],
@@ -1899,7 +1907,7 @@
       "title": "Белая вязаная косынка",
       "short": "Белая вязаная косынка",
       "description": "Белая вязаная косынка.",
-      "price": "по запросу",
+      "price": "5 BYN к образу",
       "images": [
         "images/kerchief-k1/01.jpg"
       ],

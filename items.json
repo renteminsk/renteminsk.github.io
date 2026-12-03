@@ -711,6 +711,18 @@
       "demo": false
     },
     {
+      "id": "dress-d36",
+      "category": "dresses",
+      "title": "Чёрное бархатное готическое платье",
+      "short": "Чёрное бархатное длинное платье с кружевом и разрезами",
+      "description": "Чёрное бархатное длинное платье с кружевом и разрезами.",
+      "price": "60 BYN",
+      "images": [
+        "images/dress-d36/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",
@@ -809,18 +821,6 @@
       "images": [
         "images/dress-d37/01.jpg",
         "images/dress-d37/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d36",
-      "category": "dresses",
-      "title": "Чёрное бархатное длинное платье с кружевом и разрезами",
-      "short": "Чёрное бархатное длинное платье с кружевом и разрезами",
-      "description": "Чёрное бархатное длинное платье с кружевом и разрезами.",
-      "price": "по запросу",
-      "images": [
-        "images/dress-d36/01.jpg"
       ],
       "demo": false
     },

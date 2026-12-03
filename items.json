@@ -203,6 +203,20 @@
       "demo": false
     },
     {
+      "id": "look-boheme",
+      "category": "looks",
+      "title": "Bohème",
+      "short": "Чёрный вязаный жилет и белая ярусная макси-юбка",
+      "description": "Готовый образ «Bohème»: чёрный вязаный жилет с шестигранным кружевом, белая юбка с оборками на кулиске.",
+      "price": "60 BYN",
+      "images": [
+        "images/look-boheme/01.jpg",
+        "images/look-boheme/02.jpg",
+        "images/look-boheme/03.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-carmilla",
       "category": "looks",
       "title": "Carmilla",
@@ -269,20 +283,6 @@
       "images": [
         "images/look-hiver/01.jpg",
         "images/look-hiver/02.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "look-boheme",
-      "category": "looks",
-      "title": "Bohème",
-      "short": "Чёрный вязаный жилет и белая ярусная макси-юбка",
-      "description": "Готовый образ «Bohème»: чёрный вязаный жилет с шестигранным кружевом, завязанный спереди, и белая ярусная макси-юбка с оборками на кулиске.",
-      "price": "по запросу",
-      "images": [
-        "images/look-boheme/01.jpg",
-        "images/look-boheme/02.jpg",
-        "images/look-boheme/03.jpg"
       ],
       "demo": false
     },

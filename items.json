@@ -1973,12 +1973,17 @@
       "title": "Чёрная длинная ярусная юбка",
       "short": "Чёрная длинная ярусная юбка",
       "description": "Чёрная длинная ярусная юбка.",
-      "price": "по запросу",
+      "price": "20 BYN",
       "images": [
         "images/skirt-s8/01.jpg",
         "images/skirt-s8/02.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
     },
     {
       "id": "skirt-s7",
@@ -1986,11 +1991,14 @@
       "title": "Чёрная длинная юбка с воланом и шнуровкой на разрезе",
       "short": "Чёрная длинная юбка с воланом и шнуровкой на разрезе",
       "description": "Чёрная длинная юбка с воланом и шнуровкой на разрезе.",
-      "price": "по запросу",
+      "price": "20 BYN",
       "images": [
         "images/skirt-s7/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "L"
+      ]
     },
     {
       "id": "skirt-s4",
@@ -1998,11 +2006,14 @@
       "title": "Белая мини-юбка баллон",
       "short": "Белая мини-юбка баллон",
       "description": "Белая мини-юбка баллон.",
-      "price": "по запросу",
+      "price": "20 BYN",
       "images": [
         "images/skirt-s4/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "S"
+      ]
     },
     {
       "id": "pants-p2",

@@ -519,6 +519,22 @@
       "demo": false
     },
     {
+      "id": "dress-d2",
+      "category": "dresses",
+      "title": "Белое прозрачное пляжное платье",
+      "short": "Белое прозрачное платье с рукавами-колокол и открытой спиной",
+      "description": "Белое длинное прозрачное платье с рукавами-колокол и открытой спиной. Размеры XS–M.",
+      "sizes": [
+        "M"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/dress-d2/01.jpg",
+        "images/dress-d2/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d46",
       "category": "dresses",
       "title": "Белое ярусное макси-платье на бретелях",
@@ -1075,24 +1091,6 @@
         "images/dress-d1/01.jpg",
         "images/dress-d1/02.jpg",
         "images/dress-d1/03.jpg"
-      ],
-      "demo": false
-    },
-    {
-      "id": "dress-d2",
-      "category": "dresses",
-      "title": "Белое прозрачное платье с рукавами",
-      "short": "Белое прозрачное платье с рукавами-колокол и открытой спиной",
-      "description": "Белое длинное прозрачное платье с рукавами-колокол и открытой спиной. Размеры XS–M.",
-      "sizes": [
-        "XS",
-        "S",
-        "M"
-      ],
-      "price": "по запросу",
-      "images": [
-        "images/dress-d2/01.jpg",
-        "images/dress-d2/02.jpg"
       ],
       "demo": false
     },

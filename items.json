@@ -2099,11 +2099,11 @@
       "title": "Короткая коричневая шуба с капюшоном",
       "short": "Короткая коричневая шуба с капюшоном",
       "description": "Короткая коричневая шуба с капюшоном.",
-      "price": "по запросу",
+      "price": "50 BYN",
       "images": [
+        "images/fur-f1/03.jpg",
         "images/fur-f1/01.jpg",
-        "images/fur-f1/02.jpg",
-        "images/fur-f1/03.jpg"
+        "images/fur-f1/02.jpg"
       ],
       "demo": false
     },

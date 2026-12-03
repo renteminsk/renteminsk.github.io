@@ -558,11 +558,11 @@
       "short": "Белое атласное платье с кружевом",
       "description": "Белое атласное платье с кружевом.",
       "sizes": [
-        "XS",
         "S",
-        "M"
+        "M",
+        "L"
       ],
-      "price": "по запросу",
+      "price": "90 BYN",
       "images": [
         "images/dress-d14/01.jpg",
         "images/dress-d14/02.jpg",

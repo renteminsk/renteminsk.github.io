@@ -507,6 +507,19 @@
       "demo": false
     },
     {
+      "id": "dress-d46",
+      "category": "dresses",
+      "title": "Белое ярусное макси-платье на бретелях",
+      "short": "Белое ярусное макси-платье на бретелях",
+      "description": "Белое ярусное макси-платье на бретелях.",
+      "price": "по запросу",
+      "images": [
+        "images/dress-d46/01.jpg",
+        "images/dress-d46/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "dress-d45",
       "category": "dresses",
       "title": "Белый сарафан с голубым цветочным принтом",

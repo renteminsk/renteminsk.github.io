@@ -1548,11 +1548,9 @@
       "short": "Белый топ и белые шорты",
       "description": "Белый топ и белые шорты.",
       "sizes": [
-        "XS",
-        "S",
-        "M"
+        "S"
       ],
-      "price": "по запросу",
+      "price": "50 BYN",
       "images": [
         "images/set-s4/01.jpg?v=2",
         "images/set-s4/02.jpg?v=2"

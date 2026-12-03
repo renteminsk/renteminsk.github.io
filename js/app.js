@@ -48,12 +48,26 @@
       return catOk && sizeOk;
     });
 
-    if (state.sort === "title") {
-      items = [...items].sort((a, b) =>
-        a.title.localeCompare(b.title, "ru", { sensitivity: "base" })
-      );
+    if (state.sort === "price-asc" || state.sort === "price-desc") {
+      const direction = state.sort === "price-asc" ? 1 : -1;
+      items = [...items].sort((a, b) => {
+        const left = numericPrice(a);
+        const right = numericPrice(b);
+        if (left == null && right == null) return 0;
+        if (left == null) return 1;
+        if (right == null) return -1;
+        if (left === right) return 0;
+        return left < right ? -direction : direction;
+      });
     }
     return items;
+  }
+
+  function numericPrice(item) {
+    const match = String(item.price || "").trim().match(/^(\d+(?:[.,]\d+)?)/);
+    if (!match) return null;
+    const value = Number(match[1].replace(",", "."));
+    return Number.isFinite(value) ? value : null;
   }
 
   function renderCategories() {

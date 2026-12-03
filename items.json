@@ -1760,7 +1760,10 @@
       "images": [
         "images/top-t11/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "XS"
+      ]
     },
     {
       "id": "top-t9",
@@ -1772,7 +1775,10 @@
       "images": [
         "images/top-t9/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "M"
+      ]
     },
     {
       "id": "top-t8",

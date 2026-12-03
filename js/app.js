@@ -24,6 +24,7 @@
     emptyReset: document.getElementById("empty-reset"),
     modal: document.getElementById("item-modal"),
     modalMain: document.getElementById("modal-main"),
+    modalLoupe: document.getElementById("modal-loupe"),
     modalThumbs: document.getElementById("modal-thumbs"),
     modalCouple: document.getElementById("modal-couple"),
     modalTitle: document.getElementById("modal-title"),
@@ -222,17 +223,55 @@
     });
   }
 
+  const LOUPE_SIZE = 200;
+  const LOUPE_ZOOM = 2.35;
+  const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
+
+  function hideLoupe() {
+    els.modalLoupe.classList.remove("is-active");
+    els.modalLoupe.setAttribute("aria-hidden", "true");
+  }
+
+  function moveLoupe(event) {
+    if (!finePointer.matches) return;
+    const img = els.modalMain.querySelector("img");
+    const box = els.modalMain.getBoundingClientRect();
+    const x = event.clientX - box.left;
+    const y = event.clientY - box.top;
+    if (!img || !img.naturalWidth || x < 0 || y < 0 || x > box.width || y > box.height) {
+      hideLoupe();
+      return;
+    }
+
+    const scale = Math.max(box.width / img.naturalWidth, box.height / img.naturalHeight);
+    const renderedWidth = img.naturalWidth * scale;
+    const renderedHeight = img.naturalHeight * scale;
+    const relX = x - (box.width - renderedWidth) / 2;
+    const relY = y - (box.height - renderedHeight) / 2;
+
+    els.modalLoupe.style.left = `${event.clientX - LOUPE_SIZE / 2}px`;
+    els.modalLoupe.style.top = `${event.clientY - LOUPE_SIZE / 2}px`;
+    els.modalLoupe.style.backgroundImage = `url("${img.currentSrc || img.src}")`;
+    els.modalLoupe.style.backgroundSize = `${renderedWidth * LOUPE_ZOOM}px ${renderedHeight * LOUPE_ZOOM}px`;
+    els.modalLoupe.style.backgroundPosition = `${LOUPE_SIZE / 2 - relX * LOUPE_ZOOM}px ${LOUPE_SIZE / 2 - relY * LOUPE_ZOOM}px`;
+    els.modalLoupe.classList.add("is-active");
+    els.modalLoupe.setAttribute("aria-hidden", "false");
+  }
+
   function showModalImage(index) {
     const item = state.currentItem;
     if (!item) return;
     const images = item.images || [];
     state.activeImage = ((index % images.length) + images.length) % images.length;
 
-    els.modalMain.innerHTML = "";
-    const img = document.createElement("img");
+    let img = els.modalMain.querySelector("img");
+    if (!img) {
+      img = document.createElement("img");
+      els.modalMain.appendChild(img);
+    }
     img.src = images[state.activeImage];
     img.alt = displayTitle(item);
-    els.modalMain.appendChild(img);
+    hideLoupe();
 
     els.modalThumbs.querySelectorAll("button").forEach((b, i) => {
       b.classList.toggle("is-active", i === state.activeImage);
@@ -277,6 +316,7 @@
     els.modal.hidden = true;
     els.modal.setAttribute("aria-hidden", "true");
     document.body.classList.remove("modal-open");
+    hideLoupe();
     state.currentItem = null;
   }
 
@@ -299,6 +339,11 @@
     });
     document.addEventListener("click", (e) => {
       if (!els.size.contains(e.target)) setSizeMenuOpen(false);
+    });
+    els.modalMain.addEventListener("mousemove", moveLoupe);
+    els.modalMain.addEventListener("mouseleave", hideLoupe);
+    finePointer.addEventListener("change", (event) => {
+      if (!event.matches) hideLoupe();
     });
     els.sort.addEventListener("change", () => {
       state.sort = els.sort.value;

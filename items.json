@@ -2642,7 +2642,12 @@
         "images/corset-c1/01.jpg?v=2"
       ],
       "demo": false,
-      "price": "30 BYN"
+      "price": "30 BYN",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
     },
     {
       "id": "corset-c2",

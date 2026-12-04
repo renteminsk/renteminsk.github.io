@@ -238,6 +238,7 @@
     tops: "топ",
     capes: "накидка",
     furs: "шуба",
+    jackets: "куртка",
     glasses: "очки",
     gloves: "перчатки",
     kerchiefs: "косынка",

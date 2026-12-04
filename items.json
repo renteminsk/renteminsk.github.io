@@ -41,6 +41,10 @@
       "label": "Шубы"
     },
     {
+      "id": "jackets",
+      "label": "Куртки"
+    },
+    {
       "id": "kerchiefs",
       "label": "Косынки"
     },
@@ -2483,6 +2487,22 @@
       "price": "20 BYN",
       "images": [
         "images/shoes-s2/01.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "jacket-j1",
+      "category": "jackets",
+      "title": "Чёрная кожаная куртка-бомбер оверсайз",
+      "short": "Чёрная кожаная куртка-бомбер оверсайз",
+      "description": "Чёрная куртка-бомбер оверсайз из экокожи на молнии, с воротником-стойкой и резинками на манжетах и по низу.",
+      "sizes": [
+        "XL"
+      ],
+      "price": "50 BYN",
+      "images": [
+        "images/jacket-j1/01.jpg",
+        "images/jacket-j1/02.jpg"
       ],
       "demo": false
     }

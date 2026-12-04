@@ -2301,6 +2301,18 @@
       "demo": false
     },
     {
+      "id": "glasses-g7",
+      "category": "glasses",
+      "title": "Серебристые зеркальные очки",
+      "short": "Серебристые зеркальные очки",
+      "description": "Серебристые очки в обтекаемой спортивной оправе с зеркальными линзами.",
+      "price": "5 BYN",
+      "images": [
+        "images/glasses-g7/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "gloves-g1",
       "category": "gloves",
       "title": "Длинные сетчатые перчатки с сине-зелёным принтом",

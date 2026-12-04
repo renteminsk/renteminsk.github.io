@@ -991,3 +991,13 @@ body.modal-open {
   border: 2px solid #f7f3ee;
   box-sizing: content-box;
 }
+
+/* red filled hearts */
+.fav-toggle.is-active svg,
+.fav-bar-btn.has-items .fav-bar-heart {
+  fill: #d0263b;
+  stroke: #d0263b;
+}
+.fav-toggle.is-active {
+  color: #d0263b;
+}

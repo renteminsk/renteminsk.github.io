@@ -429,17 +429,9 @@
     const ids = panelItemIds();
     if (!ids.length) return;
     const url = shareUrl(ids);
-    if (typeof navigator.share === "function") {
-      try {
-        await navigator.share({ title: "Подборка Rente Minsk", url });
-        return;
-      } catch (err) {
-        if (err && err.name === "AbortError") return;
-      }
-    }
     try {
       await navigator.clipboard.writeText(url);
-      showToast("Ссылка скопирована");
+      markCopied();
     } catch {
       const input = document.createElement("input");
       input.value = url;
@@ -450,12 +442,25 @@
       input.select();
       try {
         document.execCommand("copy");
-        showToast("Ссылка скопирована");
+        markCopied();
       } catch {
         showToast("Не удалось скопировать ссылку");
       }
       input.remove();
     }
+  }
+
+  function markCopied() {
+    showToast("Ссылка скопирована");
+    const btn = document.getElementById("fav-share");
+    if (!btn) return;
+    clearTimeout(btn._copiedTimer);
+    btn.textContent = "Скопировано";
+    btn.classList.add("is-copied");
+    btn._copiedTimer = setTimeout(() => {
+      btn.textContent = "Отправить ссылкой";
+      btn.classList.remove("is-copied");
+    }, 2000);
   }
 
   function renderFavRow(item, removable) {

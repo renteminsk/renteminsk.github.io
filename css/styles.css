@@ -1001,3 +1001,29 @@ body.modal-open {
 .fav-toggle.is-active {
   color: #d0263b;
 }
+
+/* clearer card hearts + red labeled toggle */
+.item-wrap .fav-toggle {
+  width: 48px;
+  height: 48px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+}
+.fav-toggle svg {
+  width: 26px;
+  height: 26px;
+  stroke-width: 1.9;
+}
+.fav-toggle-labeled svg {
+  width: 20px;
+  height: 20px;
+}
+.fav-toggle-labeled.is-active {
+  background: #d0263b;
+  border-color: #d0263b;
+  color: #fff;
+}
+.fav-toggle-labeled.is-active svg {
+  fill: #fff;
+  stroke: #fff;
+}

@@ -13,6 +13,10 @@
       "label": "Свадебные платья"
     },
     {
+      "id": "corsets",
+      "label": "Корсеты"
+    },
+    {
       "id": "sets",
       "label": "Комплекты"
     },
@@ -2503,6 +2507,17 @@
       "images": [
         "images/jacket-j1/01.jpg",
         "images/jacket-j1/02.jpg"
+      ],
+      "demo": false
+    },
+    {
+      "id": "corset-c1",
+      "category": "corsets",
+      "title": "Розовый жаккардовый корсет с рюшами",
+      "short": "Розовый жаккардовый корсет с рюшами",
+      "description": "Розовый корсет из жаккарда с узором, рюшами по краю, атласными лентами и застёжкой на крючках спереди.",
+      "images": [
+        "images/corset-c1/01.jpg"
       ],
       "demo": false
     }

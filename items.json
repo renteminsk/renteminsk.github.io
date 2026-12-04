@@ -2439,6 +2439,18 @@
       ]
     },
     {
+      "id": "acc-a5",
+      "category": "accessories",
+      "title": "Чёрный кружевной веер",
+      "short": "Чёрный кружевной веер",
+      "description": "Чёрный веер с кружевом и золотистым узором у основания.",
+      "price": "10 BYN",
+      "images": [
+        "images/acc-a5/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "shoes-s4",
       "category": "shoes",
       "title": "Тёмно-серые замшевые ботфорты на шпильке",

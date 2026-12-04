@@ -266,6 +266,8 @@ code {
   cursor: pointer;
   text-align: left;
   white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .size-filter-menu {
@@ -275,6 +277,9 @@ code {
   left: 0;
   min-width: 100%;
   width: max-content;
+  max-height: min(70vh, 28rem);
+  overflow-x: hidden;
+  overflow-y: auto;
   background: var(--paper);
   border: 1px solid var(--line);
   border-radius: 2px;
@@ -282,6 +287,26 @@ code {
 }
 
 .size-filter-menu[hidden] {
+  display: none;
+}
+
+.size-filter-heading {
+  margin: 0;
+  padding: 0.5rem 0.8rem 0.15rem;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.size-filter-group + .size-filter-group {
+  margin-top: 0.15rem;
+  padding-top: 0.1rem;
+  border-top: 1px solid var(--line);
+}
+
+.size-filter-group[hidden] {
   display: none;
 }
 

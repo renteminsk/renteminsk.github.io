@@ -63,10 +63,7 @@
   function filteredItems() {
     let items = state.data.items.filter((item) => {
       const catOk = state.category === "all" || item.category === state.category;
-      const sizeOk =
-        state.sizes.length === 0 ||
-        (item.sizes || []).some((size) => state.sizes.includes(size));
-      return catOk && sizeOk;
+      return catOk && itemMatchesSizeFilter(item);
     });
 
     if (state.sort === "price-asc" || state.sort === "price-desc") {
@@ -123,6 +120,95 @@
   }
 
   const SIZE_ORDER = ["XS", "S", "M", "L", "XL"];
+  const SHOE_SIZE_RE = /^\d+$/;
+
+  function isShoeSize(size) {
+    return SHOE_SIZE_RE.test(String(size == null ? "" : size));
+  }
+
+  function isShoeItem(item) {
+    return Boolean(item) && item.category === "shoes";
+  }
+
+  function itemSizeList(item) {
+    const sizes = item && item.sizes;
+    return Array.isArray(sizes) ? sizes : [];
+  }
+
+  function selectedClothingSizes(sizes) {
+    const list = Array.isArray(sizes) ? sizes : [];
+    return SIZE_ORDER.filter((size) => list.includes(size));
+  }
+
+  function selectedShoeSizes(sizes) {
+    const list = Array.isArray(sizes) ? sizes : [];
+    return list.filter(isShoeSize).sort((a, b) => Number(a) - Number(b));
+  }
+
+  function orderedSizes(sizes) {
+    const list = Array.isArray(sizes) ? sizes : [];
+    const clothing = selectedClothingSizes(list);
+    const shoes = selectedShoeSizes(list);
+    const known = new Set([...clothing, ...shoes]);
+    const other = list.filter((size) => !known.has(size));
+    return [...clothing, ...other, ...shoes];
+  }
+
+  function itemMatchesSizeFilter(item) {
+    if (!state.sizes.length) return true;
+    const clothingSel = selectedClothingSizes(state.sizes);
+    const shoeSel = selectedShoeSizes(state.sizes);
+    const sizes = itemSizeList(item);
+    if (shoeSel.length && !clothingSel.length) {
+      return isShoeItem(item) && sizes.some((size) => shoeSel.includes(size));
+    }
+    if (clothingSel.length && !shoeSel.length) {
+      return sizes.some((size) => clothingSel.includes(size));
+    }
+    if (isShoeItem(item)) {
+      return sizes.some((size) => shoeSel.includes(size));
+    }
+    return sizes.some((size) => clothingSel.includes(size));
+  }
+
+  function catalogShoeSizes() {
+    const found = new Set();
+    const items = (state.data && state.data.items) || [];
+    items.forEach((item) => {
+      if (!isShoeItem(item)) return;
+      itemSizeList(item).forEach((size) => {
+        if (isShoeSize(size)) found.add(String(size));
+      });
+    });
+    return [...found].sort((a, b) => Number(a) - Number(b));
+  }
+
+  function renderShoeSizeOptions() {
+    const group = document.getElementById("filter-shoe-group");
+    if (!group) return;
+    group.querySelectorAll(".size-filter-option").forEach((el) => el.remove());
+    const sizes = catalogShoeSizes();
+    sizes.forEach((size) => {
+      const label = document.createElement("label");
+      label.className = "size-filter-option";
+      const input = document.createElement("input");
+      input.type = "checkbox";
+      input.value = size;
+      const text = document.createElement("span");
+      text.textContent = size;
+      label.append(input, text);
+      group.appendChild(label);
+    });
+    group.hidden = sizes.length === 0;
+  }
+
+  function sizesFromMenu() {
+    const checked = [...els.sizeMenu.querySelectorAll("input[type='checkbox']:checked")].map(
+      (input) => input.value
+    );
+    return orderedSizes(checked);
+  }
+
 
   function setSizeMenuOpen(open) {
     els.sizeMenu.hidden = !open;
@@ -137,7 +223,7 @@
     els.sizeMenu.querySelectorAll("input[type='checkbox']").forEach((input) => {
       input.checked = state.sizes.includes(input.value);
     });
-    const label = state.sizes.length ? state.sizes.join(", ") : "размер";
+    const label = state.sizes.length ? orderedSizes(state.sizes).join(", ") : "размер";
     els.sizeLabel.textContent = label;
     els.sizeBtn.setAttribute("aria-label", state.sizes.length ? `Размер: ${label}` : "Размер");
     els.sizeClear.hidden = state.sizes.length === 0;
@@ -731,14 +817,10 @@
   }
 
   function bindUi() {
-    els.sizeMenu.querySelectorAll("input[type='checkbox']").forEach((input) => {
-      input.addEventListener("change", () => {
-        state.sizes = SIZE_ORDER.filter((size) => {
-          const box = els.sizeMenu.querySelector(`input[value="${size}"]`);
-          return box && box.checked;
-        });
-        render();
-      });
+    els.sizeMenu.addEventListener("change", (e) => {
+      if (!e.target.matches("input[type='checkbox']")) return;
+      state.sizes = sizesFromMenu();
+      render();
     });
     els.sizeClear.addEventListener("click", () => {
       state.sizes = [];
@@ -833,6 +915,7 @@
 
     pruneFavIds();
     renderCategories();
+    renderShoeSizeOptions();
     bindUi();
     render();
     bootHistory();

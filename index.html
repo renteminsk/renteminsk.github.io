@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=36" />
+  <link rel="stylesheet" href="css/styles.css?v=37" />
 </head>
 <body>
   <header class="site-bar">
@@ -46,11 +46,17 @@
               <span id="filter-size-label">размер</span>
             </button>
             <div class="size-filter-menu" id="filter-size-menu" role="group" aria-label="Размер" hidden>
-              <label class="size-filter-option"><input type="checkbox" value="XS" /><span>XS</span></label>
-              <label class="size-filter-option"><input type="checkbox" value="S" /><span>S</span></label>
-              <label class="size-filter-option"><input type="checkbox" value="M" /><span>M</span></label>
-              <label class="size-filter-option"><input type="checkbox" value="L" /><span>L</span></label>
-              <label class="size-filter-option"><input type="checkbox" value="XL" /><span>XL</span></label>
+              <div class="size-filter-group" role="group" aria-labelledby="filter-size-clothing-label">
+                <p class="size-filter-heading" id="filter-size-clothing-label">Одежда</p>
+                <label class="size-filter-option"><input type="checkbox" value="XS" /><span>XS</span></label>
+                <label class="size-filter-option"><input type="checkbox" value="S" /><span>S</span></label>
+                <label class="size-filter-option"><input type="checkbox" value="M" /><span>M</span></label>
+                <label class="size-filter-option"><input type="checkbox" value="L" /><span>L</span></label>
+                <label class="size-filter-option"><input type="checkbox" value="XL" /><span>XL</span></label>
+              </div>
+              <div class="size-filter-group" id="filter-shoe-group" role="group" aria-labelledby="filter-size-shoes-label" hidden>
+                <p class="size-filter-heading" id="filter-size-shoes-label">Обувь</p>
+              </div>
               <button type="button" class="size-filter-clear" id="filter-size-clear" hidden>сбросить</button>
             </div>
           </div>
@@ -132,6 +138,6 @@
 
   <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 
-  <script src="js/app.js?v=36" defer></script>
+  <script src="js/app.js?v=37" defer></script>
 </body>
 </html>

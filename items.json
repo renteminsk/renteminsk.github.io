@@ -2583,7 +2583,26 @@
       "images": [
         "images/corset-c1/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "price": "30 BYN"
+    },
+    {
+      "id": "corset-c2",
+      "category": "corsets",
+      "title": "Белый жаккардовый корсет с рюшами",
+      "short": "Белый жаккардовый корсет с рюшами",
+      "description": "Белый корсет из жаккарда с узором, рюшами по краю, атласной лентой и застёжкой на крючках спереди.",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "images": [
+        "images/corset-c2/01.jpg"
+      ],
+      "demo": false,
+      "price": "30 BYN"
     }
   ]
 }

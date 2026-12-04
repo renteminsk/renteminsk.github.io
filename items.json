@@ -2148,6 +2148,23 @@
       "demo": false
     },
     {
+      "id": "fur-f3",
+      "category": "furs",
+      "title": "Чёрно-белая шуба",
+      "short": "Чёрно-белая шуба",
+      "description": "Короткая шуба с плавным переходом из белого в чёрный, с капюшоном и поясом.",
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ],
+      "price": "70 BYN",
+      "images": [
+        "images/fur-f3/01.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "glasses-g1",
       "category": "glasses",
       "title": "Очки с оранжевыми линзами",

@@ -305,6 +305,7 @@
     const count = ids.length;
     els.favCount.textContent = String(count);
     els.favCount.hidden = count === 0;
+    els.favOpen.classList.toggle("has-items", count > 0);
     els.favOpen.setAttribute("aria-label", count ? `Избранное, ${count}` : "Избранное");
     document.querySelectorAll("[data-fav-id]").forEach((btn) => {
       const on = ids.includes(btn.dataset.favId);

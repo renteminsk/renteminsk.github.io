@@ -960,3 +960,34 @@ body.modal-open {
     transition: none;
   }
 }
+
+/* header favorites: heart icon only */
+.fav-bar-btn {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  min-height: 46px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(247, 243, 238, 0.94);
+}
+.fav-bar-heart {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.fav-bar-btn.has-items .fav-bar-heart {
+  fill: currentColor;
+}
+.fav-bar-btn .fav-count {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  border: 2px solid #f7f3ee;
+  box-sizing: content-box;
+}

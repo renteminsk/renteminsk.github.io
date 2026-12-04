@@ -602,7 +602,7 @@
       fitting.push(sizeText);
     }
     const hrefs = {
-      instagram: `https://instagram.com/farguino_photo?text=${encodeURIComponent(write.join(", "))}`,
+      instagram: `https://instagram.com/renteminsk?text=${encodeURIComponent(write.join(", "))}`,
       fitting: `https://instagram.com/renteminsk?text=${encodeURIComponent(fitting.join(", "))}`,
     };
     els.modalActions.querySelectorAll("a").forEach((link) => {

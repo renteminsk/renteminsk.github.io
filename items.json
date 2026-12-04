@@ -2179,7 +2179,8 @@
         "images/fur-f4/01.jpg",
         "images/fur-f4/02.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "price": "70 BYN"
     },
     {
       "id": "glasses-g1",

@@ -2,6 +2,8 @@
   "use strict";
 
   const FAV_KEY = "renteminsk-favorites";
+  const FAV_COUNTED_KEY = "renteminsk-fav-counted";
+  const FAV_COUNT_NS = "renteminsk-fav";
 
   const state = {
     data: null,
@@ -322,7 +324,10 @@
     const ids = loadFavIds();
     const index = ids.indexOf(id);
     if (index >= 0) ids.splice(index, 1);
-    else ids.push(id);
+    else {
+      ids.push(id);
+      recordFavAdds([id]);
+    }
     saveFavIds(ids);
     syncFavUi();
     if (!els.favModal.hidden && state.favMode === "own") renderFavPanel();
@@ -330,11 +335,61 @@
 
   function addFavIds(newIds) {
     const ids = loadFavIds();
+    const added = [];
     newIds.forEach((id) => {
-      if (!ids.includes(id)) ids.push(id);
+      if (!ids.includes(id)) {
+        ids.push(id);
+        added.push(id);
+      }
     });
     saveFavIds(ids);
     syncFavUi();
+    recordFavAdds(added);
+  }
+
+  function favCountKey(id) {
+    return String(id).replace(/[^A-Za-z0-9_-]/g, "_");
+  }
+
+  function loadCountedIds() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(FAV_COUNTED_KEY) || "[]");
+      if (!Array.isArray(raw)) return [];
+      return raw.map(String).filter(Boolean);
+    } catch {
+      return [];
+    }
+  }
+
+  function saveCountedIds(ids) {
+    localStorage.setItem(FAV_COUNTED_KEY, JSON.stringify(ids));
+  }
+
+  function recordFavAdds(ids) {
+    if (!ids || !ids.length) return;
+    const counted = loadCountedIds();
+    const seen = new Set(counted);
+    const fresh = [];
+    ids.forEach((id) => {
+      const key = favCountKey(id);
+      if (!key || seen.has(key)) return;
+      seen.add(key);
+      counted.push(key);
+      fresh.push(key);
+    });
+    if (!fresh.length) return;
+    saveCountedIds(counted);
+    fresh.forEach((key) => {
+      try {
+        fetch(`https://abacus.jasoncameron.dev/hit/${FAV_COUNT_NS}/${encodeURIComponent(key)}`, {
+          mode: "cors",
+          cache: "no-store",
+          keepalive: true,
+        }).catch(() => {});
+      } catch {
+        /* ignore */
+      }
+    });
   }
 
   function itemsByIds(ids) {

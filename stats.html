@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Избранное — статистика</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=44" />
+  <style>
+    .stats-bar {
+      padding: 1.15rem 1.25rem 0.35rem;
+      text-align: center;
+    }
+
+    .stats-wordmark {
+      margin: 0;
+      font-size: clamp(1.15rem, 3.4vw, 1.55rem);
+      font-weight: 500;
+      letter-spacing: 0.08em;
+    }
+
+    .stats-main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0.8rem 1.25rem 3.5rem;
+    }
+
+    .stats-main h1 {
+      margin: 0 0 0.85rem;
+      font-size: clamp(1.45rem, 4vw, 2rem);
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      text-align: left;
+    }
+
+    .stats-note,
+    .stats-status,
+    .stats-empty {
+      margin: 0 0 1rem;
+      color: var(--ink-soft);
+      font-size: 0.92rem;
+      text-align: left;
+    }
+
+    .stats-total {
+      margin: 0 0 1.1rem;
+      font-size: 1.05rem;
+      font-weight: 500;
+      text-align: left;
+    }
+
+    .stats-toolbar {
+      display: flex;
+      align-items: center;
+      margin: 0 0 1rem;
+    }
+
+    .stats-toolbar .select-wrap {
+      width: 100%;
+    }
+
+    .stats-toolbar select {
+      width: 100%;
+      max-width: 100%;
+      min-width: 0;
+      border: 1px solid var(--line);
+      background-color: var(--paper);
+      background-position: right 0.65rem center;
+      padding: 0.6rem 2rem 0.6rem 0.75rem;
+      border-radius: 2px;
+    }
+
+    .stats-list,
+    .stats-zeros-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .stats-row {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      padding: 0.75rem 0;
+    }
+
+    .stats-row img {
+      width: 72px;
+      height: 72px;
+      object-fit: cover;
+      background: var(--cream-deep);
+      flex: 0 0 auto;
+    }
+
+    .stats-row-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .stats-row-title {
+      margin: 0;
+      font-size: 0.95rem;
+      font-weight: 500;
+      line-height: 1.35;
+    }
+
+    .stats-row-cat {
+      margin: 0;
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+
+    .stats-row-count {
+      margin: 0;
+      flex: 0 0 auto;
+      min-width: 2.1rem;
+      text-align: right;
+      font-size: 1.25rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+    }
+
+    .stats-zeros-btn {
+      appearance: none;
+      border: 0;
+      background: none;
+      font: inherit;
+      color: var(--ink);
+      cursor: pointer;
+      padding: 0.85rem 0;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-align: left;
+    }
+
+    .stats-zeros-btn[hidden],
+    .stats-zeros-list[hidden],
+    .stats-empty[hidden],
+    .stats-status[hidden] {
+      display: none;
+    }
+
+    .stats-footer {
+      justify-content: center;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      .stats-row img {
+        width: 64px;
+        height: 64px;
+      }
+
+      .stats-row-count {
+        font-size: 1.15rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="stats-bar">
+    <p class="stats-wordmark">Rente Minsk</p>
+  </header>
+  <main class="stats-main">
+    <h1>Избранное — статистика</h1>
+    <p class="stats-note">Подсчёт начался 4 декабря 2026. Показано, сколько раз каждую вещь добавляли в избранное. Это анонимные числа: кто именно добавлял, не видно.</p>
+    <p class="stats-total" id="stats-total">Загружаю…</p>
+    <p class="stats-status" id="stats-status" hidden></p>
+    <div class="stats-toolbar">
+      <label class="select-wrap">
+        <span class="sr-only">Категория</span>
+        <select id="stats-category" aria-label="Категория">
+          <option value="all">Все категории</option>
+        </select>
+      </label>
+    </div>
+    <div class="stats-list" id="stats-list"></div>
+    <p class="stats-empty" id="stats-empty" hidden></p>
+    <button type="button" class="stats-zeros-btn" id="stats-zeros-btn" hidden aria-expanded="false" aria-controls="stats-zeros-list">показать без добавлений</button>
+    <div class="stats-zeros-list" id="stats-zeros-list" hidden></div>
+  </main>
+  <footer class="site-footer stats-footer">
+    <p>Rente Minsk · аренда образов в Минске</p>
+  </footer>
+  <script src="js/stats.js?v=44" defer></script>
+</body>
+</html>

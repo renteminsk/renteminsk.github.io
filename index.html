@@ -8,9 +8,15 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/styles.css?v=20" />
+  <link rel="stylesheet" href="css/styles.css?v=32" />
 </head>
 <body>
+  <header class="site-bar">
+    <button type="button" class="fav-bar-btn" id="fav-open" aria-label="Избранное">
+      <span>Избранное</span>
+      <span class="fav-count" id="fav-count" hidden></span>
+    </button>
+  </header>
   <main>
     <section class="hero" id="top" aria-label="Главный экран">
       <p class="hero-wordmark">Rente Minsk</p>
@@ -95,6 +101,7 @@
           <p class="modal-cat" id="modal-cat"></p>
           <p class="modal-desc" id="modal-desc"></p>
           <p class="modal-look-note" id="modal-look-note" hidden>*образ при необходимости можно дополнить обувью и аксессуарами за доп. оплату</p>
+          <div class="modal-fav" id="modal-fav"></div>
           <div class="modal-actions" id="modal-actions" hidden>
             <a class="pill" data-action="instagram" href="https://instagram.com/farguino_photo" target="_blank" rel="noopener noreferrer">Написать в Instagram</a>
             <a class="pill pill-outline" data-action="fitting" href="https://instagram.com/renteminsk" target="_blank" rel="noopener noreferrer">Записаться на примерку</a>
@@ -104,6 +111,27 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=31" defer></script>
+  <div class="modal fav-modal" id="fav-modal" hidden aria-hidden="true">
+    <div class="modal-backdrop" data-fav-close></div>
+    <div class="modal-dialog fav-dialog" role="dialog" aria-modal="true" aria-labelledby="fav-title">
+      <div class="modal-top">
+        <button type="button" class="text-btn" data-fav-close>← к каталогу</button>
+        <button type="button" class="modal-x" data-fav-close aria-label="Закрыть">×</button>
+      </div>
+      <h2 id="fav-title">Избранное</h2>
+      <div class="fav-list" id="fav-list"></div>
+      <p class="fav-empty" id="fav-empty" hidden>В избранном пока ничего нет.</p>
+      <p class="fav-total" id="fav-total">Итого: 0 BYN</p>
+      <div class="fav-actions" id="fav-actions">
+        <button type="button" class="pill" id="fav-share">Поделиться</button>
+        <button type="button" class="pill pill-outline" id="fav-clear">Очистить</button>
+        <button type="button" class="pill" id="fav-add-shared" hidden>Добавить в моё избранное</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+  <script src="js/app.js?v=32" defer></script>
 </body>
 </html>

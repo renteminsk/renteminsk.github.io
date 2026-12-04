@@ -1,6 +1,8 @@
 (() => {
   "use strict";
 
+  const FAV_KEY = "renteminsk-favorites";
+
   const state = {
     data: null,
     category: "all",
@@ -8,6 +10,8 @@
     sort: "default",
     activeImage: 0,
     currentItem: null,
+    favMode: "own",
+    sharedIds: [],
   };
 
   const els = {
@@ -31,7 +35,19 @@
     modalCat: document.getElementById("modal-cat"),
     modalDesc: document.getElementById("modal-desc"),
     modalLookNote: document.getElementById("modal-look-note"),
+    modalFav: document.getElementById("modal-fav"),
     modalActions: document.getElementById("modal-actions"),
+    favOpen: document.getElementById("fav-open"),
+    favCount: document.getElementById("fav-count"),
+    favModal: document.getElementById("fav-modal"),
+    favTitle: document.getElementById("fav-title"),
+    favList: document.getElementById("fav-list"),
+    favEmpty: document.getElementById("fav-empty"),
+    favTotal: document.getElementById("fav-total"),
+    favShare: document.getElementById("fav-share"),
+    favClear: document.getElementById("fav-clear"),
+    favAddShared: document.getElementById("fav-add-shared"),
+    toast: document.getElementById("toast"),
   };
 
   function sizeLabel(size) {
@@ -73,6 +89,12 @@
     if (!match) return null;
     const value = Number(match[1].replace(",", "."));
     return Number.isFinite(value) ? value : null;
+  }
+
+  function formatTotal(sum) {
+    const rounded = Math.round(sum * 100) / 100;
+    const text = Number.isInteger(rounded) ? String(rounded) : String(rounded);
+    return `Итого: ${text} BYN`;
   }
 
   function renderCategories() {
@@ -171,7 +193,276 @@
     if (priceText) el.append(document.createTextNode(priceText));
   }
 
+  function loadFavIds() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+      if (!Array.isArray(raw)) return [];
+      return raw.map(String).filter(Boolean);
+    } catch {
+      return [];
+    }
+  }
+
+  function saveFavIds(ids) {
+    localStorage.setItem(FAV_KEY, JSON.stringify(ids));
+  }
+
+  function knownItemIds() {
+    return new Set((state.data && state.data.items ? state.data.items : []).map((item) => item.id));
+  }
+
+  function favIds() {
+    const known = knownItemIds();
+    const ids = loadFavIds();
+    return known.size ? ids.filter((id) => known.has(id)) : ids;
+  }
+
+  function pruneFavIds() {
+    const cleaned = favIds();
+    const current = loadFavIds();
+    if (cleaned.length !== current.length || cleaned.some((id, i) => id !== current[i])) {
+      saveFavIds(cleaned);
+    }
+    return cleaned;
+  }
+
+  function isFav(id) {
+    return loadFavIds().includes(id);
+  }
+
+  function toggleFav(id) {
+    const ids = loadFavIds();
+    const index = ids.indexOf(id);
+    if (index >= 0) ids.splice(index, 1);
+    else ids.push(id);
+    saveFavIds(ids);
+    syncFavUi();
+    if (!els.favModal.hidden && state.favMode === "own") renderFavPanel();
+  }
+
+  function addFavIds(newIds) {
+    const ids = loadFavIds();
+    newIds.forEach((id) => {
+      if (!ids.includes(id)) ids.push(id);
+    });
+    saveFavIds(ids);
+    syncFavUi();
+  }
+
+  function itemsByIds(ids) {
+    if (!state.data) return [];
+    const map = new Map(state.data.items.map((item) => [item.id, item]));
+    return ids.map((id) => map.get(id)).filter(Boolean);
+  }
+
+  function favSum(items) {
+    return items.reduce((sum, item) => {
+      const value = numericPrice(item);
+      return value == null ? sum : sum + value;
+    }, 0);
+  }
+
+  function heartIcon() {
+    const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+    svg.setAttribute("viewBox", "0 0 24 24");
+    svg.setAttribute("aria-hidden", "true");
+    svg.setAttribute("focusable", "false");
+    const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    path.setAttribute(
+      "d",
+      "M12.1 20.3s-7.1-4.5-9.4-8.3C1.1 9.4 1.6 5.7 4.7 4.3c1.9-.9 4.1-.4 5.5 1.3 1.4-1.7 3.6-2.2 5.5-1.3 3.1 1.4 3.6 5.1 2 7.7-2.3 3.8-9.4 8.3-9.4 8.3z"
+    );
+    svg.appendChild(path);
+    return svg;
+  }
+
+  function createFavToggle(id, withLabel) {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = withLabel ? "fav-toggle fav-toggle-labeled" : "fav-toggle";
+    btn.dataset.favId = id;
+    const on = isFav(id);
+    btn.classList.toggle("is-active", on);
+    btn.setAttribute("aria-pressed", on ? "true" : "false");
+    btn.setAttribute("aria-label", on ? "Убрать из избранного" : "В избранное");
+    btn.appendChild(heartIcon());
+    if (withLabel) {
+      const span = document.createElement("span");
+      span.className = "fav-toggle-label";
+      span.textContent = on ? "В избранном" : "В избранное";
+      btn.appendChild(span);
+    }
+    btn.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      toggleFav(id);
+    });
+    return btn;
+  }
+
+  function syncFavUi() {
+    const ids = state.data ? favIds() : loadFavIds();
+    const count = ids.length;
+    els.favCount.textContent = String(count);
+    els.favCount.hidden = count === 0;
+    els.favOpen.setAttribute("aria-label", count ? `Избранное, ${count}` : "Избранное");
+    document.querySelectorAll("[data-fav-id]").forEach((btn) => {
+      const on = ids.includes(btn.dataset.favId);
+      btn.classList.toggle("is-active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      btn.setAttribute("aria-label", on ? "Убрать из избранного" : "В избранное");
+      const label = btn.querySelector(".fav-toggle-label");
+      if (label) label.textContent = on ? "В избранном" : "В избранное";
+    });
+  }
+
+  let toastTimer = 0;
+  function showToast(message) {
+    els.toast.textContent = message;
+    els.toast.hidden = false;
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => {
+      els.toast.hidden = true;
+    }, 2200);
+  }
+
+  function panelItemIds() {
+    if (state.favMode === "shared") return itemsByIds(state.sharedIds).map((item) => item.id);
+    return favIds();
+  }
+
+  function shareUrl(ids) {
+    const path = location.pathname.replace(/index\.html$/, "");
+    const url = new URL(path, location.origin);
+    const base = `${url.origin}${url.pathname}`;
+    return `${base}?fav=${ids.join(",")}`;
+  }
+
+  async function shareFavorites() {
+    const ids = panelItemIds();
+    if (!ids.length) return;
+    const url = shareUrl(ids);
+    if (typeof navigator.share === "function") {
+      try {
+        await navigator.share({ title: "Подборка Rente Minsk", url });
+        return;
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(url);
+      showToast("Ссылка скопирована");
+    } catch {
+      const input = document.createElement("input");
+      input.value = url;
+      input.setAttribute("readonly", "");
+      input.style.position = "fixed";
+      input.style.left = "-9999px";
+      document.body.appendChild(input);
+      input.select();
+      try {
+        document.execCommand("copy");
+        showToast("Ссылка скопирована");
+      } catch {
+        showToast("Не удалось скопировать ссылку");
+      }
+      input.remove();
+    }
+  }
+
+  function renderFavRow(item, removable) {
+    const row = document.createElement("article");
+    row.className = "fav-row";
+
+    const open = document.createElement("button");
+    open.type = "button";
+    open.className = "fav-row-open";
+    open.setAttribute("aria-label", `${displayTitle(item)}. Подробнее`);
+
+    const img = document.createElement("img");
+    img.src = (item.images && item.images[0]) || "";
+    img.alt = "";
+
+    const text = document.createElement("div");
+    text.className = "fav-row-text";
+    const title = document.createElement("p");
+    title.className = "fav-row-title";
+    title.textContent = displayTitle(item);
+    const meta = document.createElement("p");
+    meta.className = "fav-row-meta";
+    fillMeta(meta, item);
+    text.append(title, meta);
+    open.append(img, text);
+    open.addEventListener("click", () => openItem(item));
+    row.appendChild(open);
+
+    if (removable) {
+      const remove = document.createElement("button");
+      remove.type = "button";
+      remove.className = "fav-row-remove";
+      remove.textContent = "Убрать";
+      remove.setAttribute("aria-label", `Убрать «${displayTitle(item)}» из избранного`);
+      remove.addEventListener("click", () => toggleFav(item.id));
+      row.appendChild(remove);
+    }
+    return row;
+  }
+
+  function renderFavPanel() {
+    const isShared = state.favMode === "shared";
+    const ids = isShared ? state.sharedIds : favIds();
+    const items = itemsByIds(ids);
+    els.favTitle.textContent = isShared ? "Подборка" : "Избранное";
+    els.favList.replaceChildren();
+    items.forEach((item) => {
+      els.favList.appendChild(renderFavRow(item, !isShared));
+    });
+    const empty = items.length === 0;
+    els.favEmpty.hidden = !empty;
+    els.favEmpty.textContent = isShared
+      ? "В этой подборке нет вещей."
+      : "В избранном пока ничего нет.";
+    els.favTotal.textContent = formatTotal(favSum(items));
+    els.favShare.hidden = empty;
+    els.favClear.hidden = isShared || empty;
+    els.favAddShared.hidden = !isShared || empty;
+  }
+
+  function openFavPanel(mode, ids) {
+    state.favMode = mode;
+    state.sharedIds = mode === "shared" ? ids || [] : [];
+    renderFavPanel();
+    els.favModal.hidden = false;
+    els.favModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("modal-open");
+  }
+
+  function closeFavPanel() {
+    if (els.favModal.hidden) return;
+    els.favModal.hidden = true;
+    els.favModal.setAttribute("aria-hidden", "true");
+    if (els.modal.hidden) document.body.classList.remove("modal-open");
+  }
+
+  function readSharedFavIds() {
+    const params = new URLSearchParams(location.search);
+    if (!params.has("fav")) return null;
+    const raw = params.get("fav") || "";
+    const seen = new Set();
+    return raw.split(",").reduce((ids, part) => {
+      const id = part.trim();
+      if (!id || seen.has(id)) return ids;
+      seen.add(id);
+      ids.push(id);
+      return ids;
+    }, []);
+  }
+
   function renderCard(item) {
+    const wrap = document.createElement("article");
+    wrap.className = "item-wrap";
+
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "item";
@@ -201,7 +492,8 @@
 
     btn.append(media, title, price);
     btn.addEventListener("click", () => openItem(item));
-    return btn;
+    wrap.append(btn, createFavToggle(item.id, false));
+    return wrap;
   }
 
   function render() {
@@ -211,6 +503,7 @@
     els.count.textContent = `Найдено: ${items.length}`;
     els.empty.hidden = items.length > 0;
     syncFilters();
+    syncFavUi();
   }
 
   function syncBookingLinks(item) {
@@ -402,6 +695,8 @@
     els.modalActions.hidden = false;
     syncBookingLinks(item);
 
+    els.modalFav.replaceChildren(createFavToggle(item.id, true));
+
     els.modalThumbs.innerHTML = "";
     (item.images || []).forEach((src, i) => {
       const thumb = document.createElement("button");
@@ -429,7 +724,7 @@
       : null;
     els.modal.hidden = true;
     els.modal.setAttribute("aria-hidden", "true");
-    document.body.classList.remove("modal-open");
+    if (els.favModal.hidden) document.body.classList.remove("modal-open");
     state.currentItem = null;
     restoreScroll(scrollY);
   }
@@ -470,10 +765,33 @@
     els.modal.querySelectorAll("[data-close]").forEach((el) => {
       el.addEventListener("click", requestCloseModal);
     });
+    els.favOpen.addEventListener("click", () => openFavPanel("own"));
+    els.favModal.querySelectorAll("[data-fav-close]").forEach((el) => {
+      el.addEventListener("click", closeFavPanel);
+    });
+    els.favShare.addEventListener("click", () => {
+      shareFavorites();
+    });
+    els.favClear.addEventListener("click", () => {
+      saveFavIds([]);
+      syncFavUi();
+      renderFavPanel();
+    });
+    els.favAddShared.addEventListener("click", () => {
+      const ids = itemsByIds(state.sharedIds).map((item) => item.id);
+      const before = new Set(loadFavIds());
+      const added = ids.filter((id) => !before.has(id));
+      addFavIds(ids);
+      showToast(added.length ? "Добавлено в избранное" : "Уже в избранном");
+    });
     document.addEventListener("keydown", (e) => {
       if (e.key !== "Escape") return;
       if (!els.modal.hidden) {
         requestCloseModal();
+        return;
+      }
+      if (!els.favModal.hidden) {
+        closeFavPanel();
         return;
       }
       if (!els.sizeMenu.hidden) {
@@ -512,11 +830,14 @@
       return;
     }
 
+    pruneFavIds();
     renderCategories();
     bindUi();
     render();
     bootHistory();
     applyShotMode();
+    const shared = readSharedFavIds();
+    if (shared) openFavPanel("shared", shared);
   }
 
   init();

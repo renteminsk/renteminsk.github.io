@@ -2451,7 +2451,10 @@
       "images": [
         "images/shoes-s3/01.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "39"
+      ]
     },
     {
       "id": "shoes-s1",

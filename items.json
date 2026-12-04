@@ -2169,7 +2169,12 @@
         "images/fur-f1/01.jpg",
         "images/fur-f1/02.jpg"
       ],
-      "demo": false
+      "demo": false,
+      "sizes": [
+        "S",
+        "M",
+        "L"
+      ]
     },
     {
       "id": "fur-f3",

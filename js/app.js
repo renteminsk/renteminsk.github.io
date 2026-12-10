@@ -844,7 +844,7 @@
     els.modalActions.hidden = false;
     syncBookingLinks(item);
 
-    els.modalFav.replaceChildren(createFavToggle(item.id, true));
+    els.modalFav.replaceChildren(createFavToggle(item.id, false));
 
     els.modalThumbs.innerHTML = "";
     (item.images || []).forEach((src, i) => {

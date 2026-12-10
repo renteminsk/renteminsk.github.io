@@ -1073,3 +1073,19 @@ body.modal-open {
   font-size: 0.6rem;
   border-width: 1.5px;
 }
+
+/* item popup: heart only */
+.modal-fav .fav-toggle {
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--ink);
+  background: transparent;
+  margin: 0 0 1.15rem;
+}
+.modal-fav .fav-toggle svg {
+  width: 26px;
+  height: 26px;
+}
+.modal-fav .fav-toggle.is-active {
+  border-color: #d0263b;
+}

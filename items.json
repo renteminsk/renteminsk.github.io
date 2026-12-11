@@ -165,6 +165,25 @@
       "demo": false
     },
     {
+      "id": "look-raven",
+      "category": "looks",
+      "title": "Raven",
+      "short": "Чёрный корсет, асимметричная юбка со сборками и прозрачное болеро с кружевными рукавами",
+      "description": "Готовый образ «Raven»: чёрный атласный корсет, асимметричная юбка со сборками и оборками, прозрачное болеро с длинными расклешёнными рукавами и кружевом.",
+      "sizes": [
+        "S"
+      ],
+      "price": "80 BYN",
+      "images": [
+        "images/look-raven/01.jpg",
+        "images/look-raven/02.jpg",
+        "images/look-raven/03.jpg",
+        "images/look-raven/04.jpg",
+        "images/look-raven/05.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "look-black-opera",
       "category": "looks",
       "title": "Aria",

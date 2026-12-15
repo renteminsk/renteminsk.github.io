@@ -2655,6 +2655,23 @@
       "demo": false
     },
     {
+      "id": "shoes-s9",
+      "category": "shoes",
+      "title": "Коричневые казаки с вышивкой",
+      "short": "Коричневые казаки с вышивкой",
+      "description": "Коричневые казаки с контрастной белой вышивкой.",
+      "sizes": [
+        "39",
+        "40"
+      ],
+      "price": "40 BYN",
+      "images": [
+        "images/shoes-s9/01.jpg",
+        "images/shoes-s9/02.jpg"
+      ],
+      "demo": false
+    },
+    {
       "id": "jacket-j1",
       "category": "jackets",
       "title": "Чёрная кожаная куртка-бомбер оверсайз",
